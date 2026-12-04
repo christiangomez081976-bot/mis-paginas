@@ -1,0 +1,6 @@
+// Worker "mis-paginas": publica Azúcar & Amor
+{
+  "name": "mis-paginas",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./azucar-y-amor" }
+}

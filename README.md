@@ -9,8 +9,9 @@ Cada carpeta es un sitio independiente, listo para publicar tal cual (HTML está
 
 ## Publicación
 
-Cloudflare Pages, un proyecto por carpeta:
-- Build command: *(vacío)*
-- Build output directory: la carpeta del sitio (por ejemplo `taller-movil`)
+Cloudflare Workers, uno por sitio, conectados a este repositorio (cada cambio en `main` se publica solo):
 
-Cada cambio que se sube a `main` se publica automáticamente.
+| Worker | Root directory | Configuración |
+|---|---|---|
+| `mis-paginas` | `/` | `wrangler.jsonc` → publica `azucar-y-amor/` |
+| `taller-movil` | `taller-movil` | `taller-movil/wrangler.jsonc` |

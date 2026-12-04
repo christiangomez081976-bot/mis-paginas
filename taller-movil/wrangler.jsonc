@@ -1,0 +1,6 @@
+// Worker "taller-movil": publica esta carpeta (Root directory = taller-movil en Cloudflare)
+{
+  "name": "taller-movil",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "." }
+}
