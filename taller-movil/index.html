@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18397959685"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18397959685');
+document.addEventListener('click', function (e) {
+  var link = e.target instanceof Element && e.target.closest('a[href*="wa.me/"]');
+  if (link) gtag('event', 'conversion', { 'send_to': 'AW-18397959685/zwrBCPL2iOQcEIWs6sRE' });
+});
+</script>
+<title>Taller Móvil | Mecánica a domicilio</title>
+<meta name="description" content="Mecánica profesional a domicilio. Diagnóstico y reparación donde estés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: taller nocturno. Bandas oscuras de chapa y una banda clara de "papel de orden de trabajo"; el tacómetro es el héroe. */
+:root{
+  --ink:#0d0e10;        /* fondo principal, negro aceite */
+  --ink-2:#16181c;      /* paneles */
+  --steel:#262a31;      /* líneas y bordes */
+  --chalk:#f2f0eb;      /* texto claro / banda clara */
+  --chalk-dim:#a3a6ad;  /* texto secundario sobre oscuro */
+  --paper-dim:#5b5e66;  /* texto secundario sobre claro */
+  --red:#ff2e20;        /* rojo Taller Móvil */
+  --red-deep:#c81d12;
+  --wa:#25d366;
+  --f-display:"Archivo", "Arial Narrow", Arial, sans-serif;
+  --f-body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --gut-l:max(16px, env(safe-area-inset-left, 0px));
+  --gut-r:max(16px, env(safe-area-inset-right, 0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--ink);color:var(--chalk);font-family:var(--f-body);font-size:17px;line-height:1.6;margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--chalk-dim);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red)}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+h2{font-size:clamp(40px,7vw,84px);line-height:.92;font-weight:850;font-stretch:78%;text-transform:uppercase;letter-spacing:-.01em}
+.red{color:var(--red)}
+
+/* ---------- Header ---------- */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--ink) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--steel)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--f-display);font-weight:700;letter-spacing:.06em;font-size:15px;white-space:nowrap}
+.logo{width:40px;height:34px;flex:none}
+.brand b{color:var(--red);font-weight:800}
+nav.links{display:flex;gap:28px}
+nav.links a{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk-dim);text-decoration:none;position:relative;padding:6px 0}
+nav.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+nav.links a:hover{color:var(--chalk)}
+nav.links a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--f-display);font-weight:750;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:16px 24px;border:1.5px solid transparent;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:transform .25s, border-color .25s, color .25s}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .3s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red::before{content:"";position:absolute;inset:0;background:var(--red-deep);transform:translateX(-101%);transition:transform .4s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.btn-red:hover::before{transform:none}
+.btn-ghost{border-color:var(--steel);color:var(--chalk);background:transparent}
+.btn-ghost:hover{border-color:var(--chalk)}
+.btn-sm{padding:11px 16px;font-size:12px}
+@media (max-width:860px){nav.links{display:none}}
+@media (max-width:420px){.top .btn-sm span{display:none}.top .btn-sm{padding:11px}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding-block:clamp(48px,8vw,96px) 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--steel) 1px,transparent 1px),linear-gradient(90deg,var(--steel) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse 70% 70% at 70% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 70% at 70% 40%,#000 20%,transparent 75%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-copy{min-width:0}
+.hero h1{font-size:clamp(50px,7.4vw,104px);line-height:.86;font-weight:900;font-stretch:72%;text-transform:uppercase;letter-spacing:-.015em;margin-block:22px 26px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line > span{display:inline-block;animation:lineUp .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .line:nth-child(2) > span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) > span{animation-delay:.24s}
+.underline{position:relative;display:inline-block}
+.underline::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.09em;background:var(--red);transform:scaleX(0);transform-origin:left;animation:sweep .7s .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes lineUp{from{transform:translateY(105%)}to{transform:none}}
+@keyframes sweep{to{transform:scaleX(1)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--chalk-dim);max-width:34em;margin:0 0 32px;animation:fadeUp .8s .45s both}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;animation:fadeUp .8s .6s both}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--steel);animation:fadeUp .8s .75s both}
+.stat{padding:18px 16px 0 0}
+.stat + .stat{padding-left:16px;border-left:1px solid var(--steel)}
+.stat strong{display:block;font-family:var(--f-display);font-stretch:80%;font-weight:850;font-size:clamp(24px,3vw,34px);line-height:1;text-transform:uppercase}
+.stat span{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk-dim)}
+
+/* Tacómetro */
+.gauge{position:relative;width:100%;max-width:460px;justify-self:center;aspect-ratio:1;animation:fadeUp 1s .2s both}
+.gauge svg{width:100%;height:100%;overflow:visible}
+.gauge .tick{stroke:var(--chalk-dim)}
+.gauge .tick.major{stroke:var(--chalk)}
+.gauge .tick.hot{stroke:var(--red)}
+.gauge .num{fill:var(--chalk-dim);font-family:var(--f-mono);font-size:15px}
+.gauge .num.hot{fill:var(--red)}
+#needle{transform-origin:200px 200px;transform:rotate(-135deg);transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.readout{position:absolute;left:50%;top:77%;transform:translateX(-50%);text-align:center}
+.readout .rpm{font-family:var(--f-mono);font-size:12px;letter-spacing:.2em;color:var(--chalk-dim)}
+.readout .status{margin-top:8px;font-family:var(--f-mono);font-size:13px;color:var(--chalk);display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--steel);background:var(--ink-2);white-space:nowrap}
+.readout .status i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 var(--red);animation:ping 1.6s infinite}
+.readout .status.ok i{background:var(--wa);animation:none}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 70%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .gauge{max-width:300px;order:-1;margin-bottom:8px}
+}
+@media (max-width:480px){
+  .hero .ctas .btn{width:100%}
+  .stat{padding-right:8px}.stat + .stat{padding-left:10px}
+}
+
+/* ---------- Ticker ---------- */
+.ticker{background:var(--red);color:#fff;overflow:hidden;border-block:1px solid var(--red-deep)}
+.ticker-track{display:flex;width:max-content;animation:marquee 28s linear infinite}
+.ticker-track span{font-family:var(--f-display);font-weight:800;font-stretch:85%;text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:18px 28px;display:flex;align-items:center;gap:56px;white-space:nowrap}
+.ticker-track span::after{content:"";width:10px;height:10px;background:#fff;transform:rotate(45deg)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Secciones ---------- */
+section.block{padding-block:clamp(72px,10vw,128px)}
+.head{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:end;margin-bottom:56px}
+.head p{color:var(--chalk-dim);margin:0;max-width:30em}
+@media (max-width:860px){.head{grid-template-columns:1fr}}
+
+/* Servicios: banda clara tipo orden de trabajo */
+.light{background:var(--chalk);color:var(--ink)}
+.light .eyebrow,.light .head p{color:var(--paper-dim)}
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.services{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid #dcd9d1;position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(13,14,16,.35);border-color:var(--ink)}
+.svc::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.svc:hover::before,.svc[open]::before{transform:scaleX(1)}
+.svc summary{list-style:none;cursor:pointer;padding:28px 28px 26px;display:grid;grid-template-columns:auto 1fr auto;gap:8px 20px;align-items:start}
+.svc summary::-webkit-details-marker{display:none}
+.svc .ico{width:52px;height:52px;display:grid;place-items:center;background:var(--ink);color:var(--chalk);grid-row:span 2}
+.svc .ico svg{width:28px;height:28px}
+.svc h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;font-stretch:85%;text-transform:uppercase;line-height:1.05}
+.svc .code{font-family:var(--f-mono);font-size:11px;color:var(--paper-dim);letter-spacing:.12em;display:block;margin-bottom:6px}
+.svc p{margin:0;color:var(--paper-dim);font-size:15.5px;grid-column:2}
+.svc .plus{width:34px;height:34px;border:1.5px solid var(--red);position:relative;flex:none;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s}
+.svc .plus::before,.svc .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:var(--red);transform:translate(-50%,-50%);transition:background .3s}
+.svc .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.svc[open] .plus{transform:rotate(45deg);background:var(--red)}
+.svc[open] .plus::before,.svc[open] .plus::after{background:#fff}
+.svc .more{padding:0 28px 28px 100px;animation:fadeUp .45s both}
+.svc ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px}
+.svc li{display:flex;gap:10px;font-size:15.5px}
+.svc li::before{content:"";width:6px;height:6px;margin-top:10px;background:var(--red);flex:none}
+.svc .more a{font-family:var(--f-display);font-weight:750;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red-deep);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.svc .more a:hover{text-decoration:underline}
+@media (max-width:520px){
+  .svc summary{grid-template-columns:auto 1fr;padding:22px 18px}
+  .svc .plus{grid-row:1;grid-column:3;justify-self:end;position:absolute;right:18px;top:22px}
+  .svc .ico{grid-row:auto}
+  .svc p{grid-column:1 / -1}
+  .svc .more{padding:0 18px 22px}
+}
+/* animaciones de íconos al pasar el mouse */
+.svc .pulse{stroke-dasharray:60;stroke-dashoffset:0}
+.svc:hover .pulse{animation:trace 1.2s linear infinite}
+@keyframes trace{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.svc .wrench{transform-origin:50% 50%;transition:transform .6s cubic-bezier(.3,1.6,.5,1)}
+.svc:hover .wrench{transform:rotate(-35deg)}
+.svc .gem{transform-origin:50% 50%}
+.svc:hover .gem{animation:shine 1.4s ease-in-out infinite}
+@keyframes shine{50%{transform:scale(1.12)}}
+.svc .van{transition:transform .5s}
+.svc:hover .van{animation:drive .9s ease-in-out infinite alternate}
+@keyframes drive{from{transform:translateX(-2px)}to{transform:translateX(3px)}}
+
+/* Método */
+.method .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+@media (max-width:860px){.method .wrap{grid-template-columns:1fr}}
+.method .intro{position:sticky;top:120px;align-self:start}
+@media (max-width:860px){.method .intro{position:static}}
+.method .intro p{color:var(--chalk-dim);max-width:28em;margin:28px 0 0}
+.steps{position:relative;list-style:none;margin:0;padding:0 0 0 64px;display:grid;gap:18px}
+.rail{position:absolute;left:21px;top:8px;bottom:8px;width:2px;background:var(--steel)}
+.rail i{position:absolute;inset:0;background:var(--red);transform-origin:top}
+.step{position:relative;background:var(--ink-2);border:1px solid var(--steel);padding:26px 28px;transition:border-color .3s}
+.step:hover{border-color:var(--red)}
+.step .dot{position:absolute;left:-58px;top:24px;width:34px;height:34px;display:grid;place-items:center;background:var(--ink);border:2px solid var(--red);font-family:var(--f-mono);font-size:12px;font-weight:600;color:var(--chalk)}
+.step h3{font-size:26px;font-weight:800;font-stretch:82%;text-transform:uppercase;margin-bottom:6px}
+.step p{margin:0;color:var(--chalk-dim)}
+
+/* Marcas */
+.brands{border-top:1px solid var(--steel);border-bottom:1px solid var(--steel);overflow:hidden;padding-block:8px}
+.brand-row{display:flex;width:max-content;animation:marquee 40s linear infinite}
+.brand-row.rev{animation-direction:reverse;animation-duration:46s}
+.brand-row span{font-family:var(--f-display);font-weight:900;font-stretch:70%;font-size:clamp(44px,7vw,88px);text-transform:uppercase;line-height:1.15;padding:0 28px;color:transparent;-webkit-text-stroke:1.5px var(--chalk-dim);transition:color .3s,-webkit-text-stroke-color .3s;white-space:nowrap}
+.brand-row span:hover{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.brands:hover .brand-row{animation-play-state:paused}
+.fleet{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.chip{font-family:var(--f-mono);font-size:13px;letter-spacing:.06em;padding:10px 16px;border:1px solid var(--steel);color:var(--chalk);display:inline-flex;align-items:center;gap:10px}
+.chip::before{content:"";width:8px;height:8px;background:var(--red)}
+
+/* Contacto */
+.contact{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-12%;top:50%;width:min(70vw,720px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;border:clamp(40px,7vw,90px) solid rgba(0,0,0,.12);animation:spin 30s linear infinite;border-top-color:rgba(0,0,0,.22)}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+.contact .eyebrow{color:#fff}.contact .eyebrow::before{background:#fff}
+.contact h2{margin-block:20px 18px}
+.contact p{font-size:19px;margin:0;max-width:28em}
+.card-wa{background:var(--ink);color:var(--chalk);padding:32px;display:grid;gap:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.card-wa .lbl{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk-dim)}
+.phone{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--f-display);font-stretch:80%;font-weight:850;font-size:clamp(30px,4vw,40px);letter-spacing:.01em;user-select:all;font-variant-numeric:tabular-nums}
+.copy{font-family:var(--f-mono);font-size:12px;background:transparent;border:1px solid var(--steel);color:var(--chalk);padding:8px 12px;cursor:pointer;flex:none;user-select:none}
+.copy:hover{border-color:var(--chalk)}
+.btn-wa{background:var(--wa);color:#08310f}
+.btn-wa:hover{transform:translateY(-2px)}
+
+footer{padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--steel)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer small{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk-dim)}
+footer a.up{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk-dim);text-decoration:none}
+footer a.up:hover{color:var(--chalk)}
+
+/* Botón flotante de WhatsApp */
+.fab{position:fixed;z-index:40;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);transition:transform .3s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+/* Aparición al hacer scroll (solo navegadores compatibles; si no, todo queda visible) */
+@supports (animation-timeline: view()){
+  .reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 5% entry 45%}
+  .rail i{animation:grow linear both;animation-timeline:--steps;animation-range:entry 60% exit 60%}
+  .steps{view-timeline-name:--steps}
+}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .underline::after{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+    <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3Zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.8C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4Zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6.3-.6v-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Taller Móvil, inicio">
+      <svg class="logo" viewBox="0 0 40 34" aria-hidden="true"><path d="M8 2h30l-6 30H2z" fill="none" stroke="#ff2e20" stroke-width="2"/><text x="20" y="22" text-anchor="middle" fill="#f2f0eb" font-family="Archivo, Arial, sans-serif" font-weight="900" font-style="italic" font-size="13">TM</text></svg>
+      <span>TALLER <b>MÓVIL</b></span>
+    </a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#metodo">Cómo trabajo</a>
+      <a href="#marcas">Marcas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-red btn-sm wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener"><span>Pedí tu turno</span><svg><use href="#arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="eyebrow">Mecánica profesional a domicilio</div>
+        <h1>
+          <span class="line"><span>El taller va</span></span>
+          <span class="line"><span>hasta <span class="red underline">tu auto.</span></span></span>
+        </h1>
+        <p class="lead">Diagnóstico y reparación donde estés. Atención responsable para vehículos de uso diario, alta gama y unidades de trabajo.</p>
+        <div class="ctas">
+          <a class="btn btn-red wa-link rev" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener">Pedí tu turno por WhatsApp <svg><use href="#arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>100%</strong><span>A domicilio</span></div>
+          <div class="stat"><strong>1 a 1</strong><span>Atención personal</span></div>
+          <div class="stat"><strong>0 km</strong><span>De grúa para vos</span></div>
+        </div>
+      </div>
+
+      <div class="gauge" aria-hidden="true">
+        <svg viewBox="0 0 400 400" id="tacho">
+          <circle cx="200" cy="200" r="186" fill="var(--ink-2)" stroke="var(--steel)" stroke-width="2"/>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="var(--steel)" stroke-width="1"/>
+          <g id="ticks"></g>
+          <path id="redzone" fill="none" stroke="var(--red)" stroke-width="10" stroke-linecap="butt" opacity=".9"/>
+          <g id="needle">
+            <path d="M196 200 L200 52 L204 200 Z" fill="var(--red)"/>
+            <rect x="198" y="196" width="4" height="34" fill="var(--red)"/>
+          </g>
+          <circle cx="200" cy="200" r="18" fill="var(--ink)" stroke="var(--red)" stroke-width="3"/>
+          <circle cx="200" cy="200" r="5" fill="var(--chalk)"/>
+        </svg>
+        <div class="readout">
+          <div class="rpm">RPM × 1000</div>
+          <div class="status" id="status"><i></i><span id="statusText">Iniciando diagnóstico…</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="Diagnóstico preciso, atención responsable, servicio donde estés">
+    <div class="ticker-track" aria-hidden="true">
+      <span>Diagnóstico preciso</span><span>Atención responsable</span><span>Servicio donde estés</span><span>Menos traslados</span><span>Más comodidad</span>
+      <span>Diagnóstico preciso</span><span>Atención responsable</span><span>Servicio donde estés</span><span>Menos traslados</span><span>Más comodidad</span>
+    </div>
+  </div>
+
+  <section class="block light" id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Qué hago</div>
+          <h2 style="margin-top:20px">Soluciones mecánicas, <span class="red">sin perder tiempo.</span></h2>
+        </div>
+        <p>Un servicio pensado para resolver con claridad: reviso, explico el problema y trabajo sobre lo que realmente necesita el vehículo. Tocá cada servicio para ver el detalle.</p>
+      </div>
+
+      <div class="services">
+        <details class="svc reveal" name="svc">
+          <summary>
+            <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path class="pulse" d="M2 17h7l3-7 5 14 3-7h10"/></svg></div>
+            <div><span class="code">SERVICIO 01</span><h3>Diagnóstico</h3></div>
+            <span class="plus" aria-hidden="true"></span>
+            <p>Detección precisa de fallas mecánicas y electrónicas, directamente donde está tu vehículo.</p>
+          </summary>
+          <div class="more">
+            <ul>
+              <li>Revisión en el lugar donde está el auto, sin moverlo.</li>
+              <li>Fallas mecánicas y electrónicas.</li>
+              <li>Te explico qué tiene antes de avanzar con cualquier trabajo.</li>
+            </ul>
+            <a class="wa-link" data-msg="Hola, quiero consultar por un diagnóstico de mi vehículo." href="#" target="_blank" rel="noopener">Consultar por diagnóstico <svg width="16" height="16"><use href="#arrow"/></svg></a>
+          </div>
+        </details>
+
+        <details class="svc reveal" name="svc">
+          <summary>
+            <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path class="wrench" d="M20.5 4.5a6 6 0 0 0-7.3 8.1L4.5 21.3a2.4 2.4 0 0 0 3.4 3.4l8.7-8.7a6 6 0 0 0 8.1-7.3l-3.6 3.6-3-.8-.8-3z"/></svg></div>
+            <div><span class="code">SERVICIO 02</span><h3>Mecánica general</h3></div>
+            <span class="plus" aria-hidden="true"></span>
+            <p>Mantenimiento, distribución, frenos, suspensión y reparaciones con criterio profesional.</p>
+          </summary>
+          <div class="more">
+            <ul>
+              <li>Mantenimiento programado.</li>
+              <li>Distribución.</li>
+              <li>Frenos y suspensión.</li>
+              <li>Reparaciones generales.</li>
+            </ul>
+            <a class="wa-link" data-msg="Hola, quiero consultar por un trabajo de mecánica general." href="#" target="_blank" rel="noopener">Consultar por mecánica <svg width="16" height="16"><use href="#arrow"/></svg></a>
+          </div>
+        </details>
+
+        <details class="svc reveal" name="svc">
+          <summary>
+            <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><g class="gem"><path d="M9 5h14l5 7-12 15L4 12z"/><path d="M4 12h24M12 5l4 22 4-22"/></g></svg></div>
+            <div><span class="code">SERVICIO 03</span><h3>Alta gama</h3></div>
+            <span class="plus" aria-hidden="true"></span>
+            <p>Experiencia técnica para atender vehículos premium con el cuidado que requieren.</p>
+          </summary>
+          <div class="more">
+            <ul>
+              <li>Experiencia con BMW, Mercedes-Benz, Audi y otras marcas premium.</li>
+              <li>Trabajo prolijo y cuidado del vehículo.</li>
+            </ul>
+            <a class="wa-link" data-msg="Hola, tengo un vehículo de alta gama y quiero hacer una consulta." href="#" target="_blank" rel="noopener">Consultar por alta gama <svg width="16" height="16"><use href="#arrow"/></svg></a>
+          </div>
+        </details>
+
+        <details class="svc reveal" name="svc">
+          <summary>
+            <div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><g class="van"><path d="M3 9h16v12H3zM19 13h5l5 4v4H19z"/><circle cx="8.5" cy="23" r="2.5" fill="var(--ink)"/><circle cx="23.5" cy="23" r="2.5" fill="var(--ink)"/></g></svg></div>
+            <div><span class="code">SERVICIO 04</span><h3>Flotas y trabajo</h3></div>
+            <span class="plus" aria-hidden="true"></span>
+            <p>Atención para utilitarios, vehículos comerciales y unidades de empresa.</p>
+          </summary>
+          <div class="more">
+            <ul>
+              <li>Utilitarios y vehículos comerciales.</li>
+              <li>Unidades de empresa.</li>
+              <li>Menos tiempo con la unidad parada: voy hasta donde está.</li>
+            </ul>
+            <a class="wa-link" data-msg="Hola, quiero consultar por atención para flotas / vehículos de trabajo." href="#" target="_blank" rel="noopener">Consultar por flotas <svg width="16" height="16"><use href="#arrow"/></svg></a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block method" id="metodo">
+    <div class="wrap">
+      <div class="intro">
+        <div class="eyebrow">Mi forma de trabajar</div>
+        <h2 style="margin-top:20px">La confianza empieza por <span class="red">explicar bien.</span></h2>
+        <p>No se trata solamente de reparar. Se trata de que sepas qué tiene tu auto, qué trabajo necesita y por qué.</p>
+      </div>
+      <ol class="steps">
+        <span class="rail" aria-hidden="true"><i></i></span>
+        <li class="step reveal"><span class="dot">01</span><h3>Coordinamos</h3><p>Me contás el problema y acordamos la atención.</p></li>
+        <li class="step reveal"><span class="dot">02</span><h3>Diagnóstico</h3><p>Reviso el vehículo y detecto el origen de la falla.</p></li>
+        <li class="step reveal"><span class="dot">03</span><h3>Te explico</h3><p>Recibís una explicación clara antes de avanzar.</p></li>
+        <li class="step reveal"><span class="dot">04</span><h3>Resuelvo</h3><p>Realizo el trabajo con cuidado y criterio técnico.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="marcas" style="padding-top:0">
+    <div class="wrap head" style="margin-bottom:40px">
+      <div>
+        <div class="eyebrow">Experiencia multimarca</div>
+        <h2 style="margin-top:20px">Tu vehículo, en <span class="red">buenas manos.</span></h2>
+      </div>
+      <p>Particulares, utilitarios y flotas. La atención se adapta al vehículo y al trabajo que necesita.</p>
+    </div>
+    <div class="brands" aria-label="Marcas: BMW, Mercedes-Benz, Audi, Toyota, Honda, Ford, Renault, Chevrolet, Volkswagen, Peugeot, Citroën">
+      <div class="brand-row" aria-hidden="true">
+        <span>BMW</span><span>Mercedes-Benz</span><span>Audi</span><span>Toyota</span><span>Honda</span><span>Ford</span>
+        <span>BMW</span><span>Mercedes-Benz</span><span>Audi</span><span>Toyota</span><span>Honda</span><span>Ford</span>
+      </div>
+      <div class="brand-row rev" aria-hidden="true">
+        <span>Renault</span><span>Chevrolet</span><span>Volkswagen</span><span>Peugeot</span><span>Citroën</span>
+        <span>Renault</span><span>Chevrolet</span><span>Volkswagen</span><span>Peugeot</span><span>Citroën</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="fleet">
+        <span class="chip">Particulares</span><span class="chip">Utilitarios</span><span class="chip">Flotas de empresa</span><span class="chip">Alta gama</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contacto">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Contacto</div>
+        <h2>¿Tu auto necesita atención?</h2>
+        <p>Contame qué está pasando y coordinamos una revisión por WhatsApp.</p>
+      </div>
+      <div class="card-wa reveal">
+        <span class="lbl">WhatsApp</span>
+        <div class="phone"><span id="phone">11 4915-6110</span><button class="copy" id="copy" type="button">Copiar</button></div>
+        <a class="btn btn-wa wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener"><svg style="width:22px;height:22px"><use href="#wa"/></svg> Escribime ahora</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio">
+      <svg class="logo" viewBox="0 0 40 34" aria-hidden="true"><path d="M8 2h30l-6 30H2z" fill="none" stroke="#ff2e20" stroke-width="2"/><text x="20" y="22" text-anchor="middle" fill="#f2f0eb" font-family="Archivo, Arial, sans-serif" font-weight="900" font-style="italic" font-size="13">TM</text></svg>
+      <span>TALLER <b>MÓVIL</b></span>
+    </a>
+    <small>Mecánica profesional a domicilio</small>
+    <a class="up" href="#inicio">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<a class="fab wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" style="color:#fff"><svg><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var NUM = "5491149156110";
+  document.querySelectorAll(".wa-link").forEach(function(a){
+    a.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent(a.dataset.msg || "Hola");
+  });
+
+  // Copiar número
+  var copy = document.getElementById("copy");
+  copy.addEventListener("click", function(){
+    var t = "11 4915-6110";
+    var done = function(){ copy.textContent = "Copiado"; setTimeout(function(){ copy.textContent = "Copiar"; }, 1600); };
+    try {
+      navigator.clipboard.writeText(t).then(done, function(){ selectPhone(); });
+    } catch(e){ selectPhone(); }
+  });
+  function selectPhone(){
+    var r = document.createRange(); r.selectNodeContents(document.getElementById("phone"));
+    var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+
+  // Tacómetro
+  var C = 200, R = 150, START = -135, SWEEP = 270, MAX = 8;
+  var ticks = document.getElementById("ticks"), ns = "http://www.w3.org/2000/svg";
+  function pt(angle, r){ var a = (angle - 90) * Math.PI / 180; return [C + r * Math.cos(a), C + r * Math.sin(a)]; }
+  for (var i = 0; i <= MAX * 5; i++){
+    var v = i / 5, ang = START + SWEEP * v / MAX, major = i % 5 === 0, hot = v >= 6.5;
+    var p1 = pt(ang, R), p2 = pt(ang, R - (major ? 18 : 9));
+    var l = document.createElementNS(ns, "line");
+    l.setAttribute("x1", p1[0]); l.setAttribute("y1", p1[1]); l.setAttribute("x2", p2[0]); l.setAttribute("y2", p2[1]);
+    l.setAttribute("stroke-width", major ? 3 : 1.5);
+    l.setAttribute("class", "tick" + (major ? " major" : "") + (hot ? " hot" : ""));
+    ticks.appendChild(l);
+    if (major){
+      var tp = pt(ang, R - 36), t = document.createElementNS(ns, "text");
+      t.setAttribute("x", tp[0]); t.setAttribute("y", tp[1] + 5); t.setAttribute("text-anchor", "middle");
+      t.setAttribute("class", "num" + (hot ? " hot" : "")); t.textContent = v;
+      ticks.appendChild(t);
+    }
+  }
+  var a1 = pt(START + SWEEP * 6.5 / MAX, R + 12), a2 = pt(START + SWEEP, R + 12);
+  document.getElementById("redzone").setAttribute("d", "M" + a1[0] + " " + a1[1] + " A" + (R + 12) + " " + (R + 12) + " 0 0 1 " + a2[0] + " " + a2[1]);
+
+  var needle = document.getElementById("needle");
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function setRpm(v){ needle.style.transform = "rotate(" + (START + SWEEP * Math.min(v, MAX) / MAX) + "deg)"; }
+
+  var status = document.getElementById("status"), statusText = document.getElementById("statusText");
+  var msgs = ["Revisando frenos…", "Leyendo fallas electrónicas…", "Chequeando suspensión…", "Controlando distribución…"];
+  var idle = 0.9, revving = false;
+
+  if (reduce){ setRpm(idle); statusText.textContent = "Listo para salir"; status.classList.add("ok"); return; }
+
+  // barrido inicial: como al dar arranque
+  setTimeout(function(){ needle.style.transition = "transform .7s cubic-bezier(.3,1,.4,1)"; setRpm(MAX); }, 500);
+  setTimeout(function(){ needle.style.transition = "transform .9s cubic-bezier(.3,1.3,.5,1)"; setRpm(idle); }, 1300);
+  setTimeout(function(){ needle.style.transition = ""; loop(); }, 2300);
+
+  var k = 0;
+  function loop(){
+    setInterval(function(){
+      if (revving) return;
+      setRpm(idle + (Math.random() - .5) * .18);
+    }, 260);
+    setInterval(function(){
+      if (k < msgs.length){ statusText.textContent = msgs[k++]; }
+      else { statusText.textContent = "Listo para salir"; status.classList.add("ok"); k = 0;
+        setTimeout(function(){ status.classList.remove("ok"); }, 2600); }
+    }, 2600);
+  }
+
+  // acelerar al pasar el mouse por el botón principal
+  document.querySelectorAll(".rev").forEach(function(b){
+    b.addEventListener("mouseenter", function(){ revving = true; setRpm(5.6); });
+    b.addEventListener("mouseleave", function(){ revving = false; setRpm(idle); });
+  });
+})();
+</script>
+
+</body>
+</html>

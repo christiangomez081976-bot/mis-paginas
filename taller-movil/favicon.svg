@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="8" fill="#111214"/>
+  <path d="M9 8h30l-3 32H6L9 8Z" fill="none" stroke="#ef2b22" stroke-width="3" stroke-linejoin="round"/>
+  <text x="24" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing="-1" fill="#ffffff">TM</text>
+</svg>

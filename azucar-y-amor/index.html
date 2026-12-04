@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2231%22 fill=%22%23f7ecdc%22/%3E%3Ccircle cx=%2217%22 cy=%2227%22 r=%226%22 fill=%22%23b8683f%22/%3E%3Ccircle cx=%2247%22 cy=%2227%22 r=%226%22 fill=%22%23b8683f%22/%3E%3Cellipse cx=%2232%22 cy=%2238%22 rx=%2216%22 ry=%2214%22 fill=%22%23b8683f%22/%3E%3Cellipse cx=%2232%22 cy=%2243%22 rx=%227%22 ry=%225.5%22 fill=%22%23f3dccb%22/%3E%3Ccircle cx=%2226%22 cy=%2235%22 r=%222%22/%3E%3Ccircle cx=%2238%22 cy=%2235%22 r=%222%22/%3E%3C/svg%3E">
+<title>Azúcar &amp; Amor | Pastelería artesanal</title>
+<meta name="description" content="Pastelería artesanal en Zona Oeste. Tortas, cookies, tartas, budines, alfajores y boxes hechos a pedido.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..900,100;1,9..144,400..800,100&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<style>
+/* Layout: vidriera de pastelería. Bandas de chocolate y de crema que se alternan; la tipografía blanda y redondeada hace de "glaseado". */
+:root{
+  --choco:#1f1512;      /* fondo oscuro, chocolate amargo */
+  --choco-2:#2b1e1a;
+  --cream:#f7ecdc;      /* crema */
+  --cream-2:#fdf6ec;
+  --caramel:#b8683f;    /* acento principal */
+  --caramel-deep:#8f4a29;
+  --rose:#e3a99b;       /* frosting rosa */
+  --pistachio:#a9c08b;
+  --ink:#2a1c17;        /* texto sobre crema */
+  --ink-soft:#7a6258;
+  --line:#e6d6c1;
+  --wa:#25d366;
+  --f-display:"Fraunces", Georgia, "Times New Roman", serif;
+  --f-body:"Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gut-l:max(16px, env(safe-area-inset-left, 0px));
+  --gut-r:max(16px, env(safe-area-inset-right, 0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--cream);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--choco)}
+a{color:inherit}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--caramel);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+.eyebrow{font-family:var(--f-body);font-weight:700;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--caramel)}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;font-variation-settings:"SOFT" 100}
+h2{font-size:clamp(40px,6.4vw,80px);line-height:.95;font-weight:850;letter-spacing:-.025em}
+em.sweet{font-style:italic;font-weight:450;color:var(--caramel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--f-body);font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;padding:16px 26px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn .arr{transition:transform .3s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-caramel{background:var(--caramel);color:#fff}
+.btn-caramel:hover{background:var(--caramel-deep)}
+.btn-line{border-color:rgba(247,236,220,.35);color:var(--cream)}
+.btn-line:hover{border-color:var(--cream)}
+
+/* ---------- Header ---------- */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--choco) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--cream);border-bottom:1px solid rgba(247,236,220,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.bear{width:44px;height:44px;flex:none}
+.brand-name{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand-name strong{font-family:var(--f-display);font-weight:600;font-size:22px;white-space:nowrap}
+.brand-name small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,236,220,.6);white-space:nowrap}
+nav.links{display:flex;gap:28px}
+nav.links a{text-decoration:none;font-weight:600;font-size:15px;color:rgba(247,236,220,.78);position:relative;padding:4px 0}
+nav.links a::after{content:"";position:absolute;left:50%;bottom:-2px;width:6px;height:6px;border-radius:50%;background:var(--rose);transform:translateX(-50%) scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+nav.links a:hover{color:var(--cream)}
+nav.links a:hover::after{transform:translateX(-50%) scale(1)}
+.cart-btn{display:inline-flex;align-items:center;gap:10px;background:var(--caramel);color:#fff;border:0;border-radius:999px;padding:10px 12px 10px 18px;font-weight:700;cursor:pointer;transition:background .25s}
+.cart-btn:hover{background:var(--caramel-deep)}
+.cart-btn .count{min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--choco);display:grid;place-items:center;font-size:13px;font-variant-numeric:tabular-nums}
+.cart-btn.bump{animation:bump .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bump{40%{transform:scale(1.14)}}
+@media (max-width:900px){nav.links{display:none}}
+@media (max-width:420px){.brand-name small{display:none}.cart-btn .lbl{display:none}.cart-btn{padding:10px}}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--choco);color:var(--cream);position:relative;overflow:hidden;padding-block:clamp(40px,7vw,90px) clamp(56px,8vw,110px)}
+#sugar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero-copy{min-width:0}
+.hero h1{font-size:clamp(50px,8vw,112px);line-height:.9;font-weight:900;letter-spacing:-.035em;margin:20px 0 26px}
+.hero h1 .w{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .w:nth-child(2){animation-delay:.08s}
+.hero h1 .w:nth-child(3){animation-delay:.16s}
+.hero h1 .soft{display:block;font-style:italic;font-weight:420;color:var(--rose);letter-spacing:-.02em;margin-top:.08em;position:relative;width:fit-content}
+.hero h1 .soft .w{animation-delay:.3s}
+.hero h1 .soft .w + .w{animation-delay:.38s}
+.squiggle{position:absolute;left:0;bottom:-.18em;width:100%;height:.3em;overflow:visible}
+.squiggle path{stroke:var(--caramel);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.3s 1s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(40px) rotate(2deg)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .lead{font-family:var(--f-display);font-size:clamp(19px,1.9vw,23px);line-height:1.5;color:rgba(247,236,220,.78);max-width:31em;margin:0 0 34px;animation:fadeUp .8s .55s both}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;animation:fadeUp .8s .7s both}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(247,236,220,.14);font-size:14px;color:rgba(247,236,220,.7);animation:fadeUp .8s .85s both}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pistachio)}
+.hero-art{position:relative;justify-self:center;width:min(100%,440px);animation:fadeUp 1s .25s both}
+.arch{position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:428/470;background:var(--cream-2);box-shadow:0 40px 80px -30px rgba(0,0,0,.7);animation:float 6s ease-in-out infinite}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.hero-art:hover .arch img{transform:scale(1.1)}
+.arch-shadow{position:absolute;inset:18px -18px -18px 18px;border-radius:999px 999px 28px 28px;background:var(--choco-2);z-index:-1}
+@keyframes float{50%{transform:translateY(-10px)}}
+.seal{position:absolute;left:-46px;bottom:28px;width:132px;height:132px;animation:spin 18s linear infinite}
+.seal-core{position:absolute;left:-46px;bottom:28px;width:132px;height:132px;display:grid;place-items:center;pointer-events:none}
+.seal-core span{width:62px;height:62px;border-radius:50%;background:var(--caramel);display:grid;place-items:center;font-family:var(--f-display);font-style:italic;font-weight:700;font-size:13px;color:#fff;line-height:1;text-align:center;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{order:-1;width:min(78%,340px)}
+  .seal,.seal-core{left:-30px;width:110px;height:110px;bottom:14px}
+}
+@media (max-width:480px){.hero .ctas .btn{width:100%}}
+
+/* ---------- Banda de categorías ---------- */
+.band{background:var(--caramel);color:#fff;overflow:hidden}
+.band-track{display:flex;width:max-content;animation:marquee 32s linear infinite}
+.band-track span{display:flex;align-items:center;gap:40px;padding:18px 20px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:14px;white-space:nowrap}
+.band-track span::after{content:"✦";color:var(--rose);font-size:14px;letter-spacing:0}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Menú ---------- */
+section.block{padding-block:clamp(72px,9vw,120px)}
+.head{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:end;margin-bottom:44px}
+.head p{font-family:var(--f-display);font-size:20px;line-height:1.5;color:var(--ink-soft);margin:0;max-width:26em}
+@media (max-width:860px){.head{grid-template-columns:1fr}}
+.filters{position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px);z-index:20;display:flex;gap:6px;padding:6px;background:var(--cream-2);border:1px solid var(--line);border-radius:999px;overflow-x:auto;scrollbar-width:none;box-shadow:0 10px 30px -18px rgba(42,28,23,.4);margin-bottom:48px}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;border:0;background:transparent;color:var(--ink-soft);font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--choco);color:var(--cream)}
+.cat{margin-bottom:56px}
+.cat[hidden]{display:none}
+.cat-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+.cat-head h3{font-size:clamp(28px,3.4vw,38px);font-weight:750;letter-spacing:-.02em}
+.cat-head small{font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.cat-desc{margin:-12px 0 22px;color:var(--ink-soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.item{background:var(--cream-2);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.item:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 50px -26px rgba(42,28,23,.45)}
+.item .pic{aspect-ratio:4/3;display:grid;place-items:center;position:relative;overflow:hidden}
+.item .pic svg{width:46%;height:auto;transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.item:hover .pic svg{transform:scale(1.1) rotate(-6deg)}
+.item .tag{position:absolute;left:14px;top:14px;background:var(--caramel);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.item .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item h4{margin:0;font-family:var(--f-display);font-weight:650;font-size:22px;line-height:1.15}
+.item p{margin:0;color:var(--ink-soft);font-size:15px;flex:1}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.item .price{font-size:13px;font-weight:700;color:var(--ink-soft)}
+.add{border:0;background:var(--choco);color:var(--cream);font-weight:700;font-size:14px;border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,transform .2s}
+.add:hover{background:var(--caramel)}
+.add:active{transform:scale(.94)}
+.stepper{display:inline-flex;align-items:center;background:var(--choco);border-radius:999px;color:var(--cream)}
+.stepper button{width:38px;height:38px;border:0;background:transparent;color:inherit;font-size:18px;font-weight:700;cursor:pointer;border-radius:50%}
+.stepper button:hover{background:var(--caramel)}
+.stepper output{min-width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.p-cookie{background:#f3dccb}.p-tarta{background:#f6e3c4}.p-torta{background:#f4d3d0}.p-budin{background:#efe2c9}.p-alfajor{background:#ead7cc}.p-box{background:#e3e6cf}
+
+/* ---------- Tortas personalizadas ---------- */
+.custom{background:var(--choco);color:var(--cream);border-radius:36px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;position:relative;overflow:hidden}
+.custom::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(184,104,63,.35),transparent 65%)}
+.custom > *{position:relative;min-width:0}
+.custom .eyebrow{color:var(--rose)}
+.custom h2{margin:18px 0 22px;color:var(--cream)}
+.custom h2 em{font-style:italic;font-weight:420;color:var(--rose)}
+.custom .intro p{font-family:var(--f-display);font-size:20px;line-height:1.55;color:rgba(247,236,220,.75);margin:0 0 30px;max-width:22em}
+.steps{list-style:none;margin:0;padding:0 0 0 0;position:relative}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:4px 12px;padding:22px 0;border-top:1px solid rgba(247,236,220,.12);position:relative}
+.steps li:last-child{border-bottom:1px solid rgba(247,236,220,.12)}
+.steps .n{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--caramel);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--rose);grid-row:span 2;transition:background .3s,color .3s}
+.steps li:hover .n{background:var(--caramel);color:#fff}
+.steps h3{font-size:25px;font-weight:550}
+.steps p{margin:0;color:rgba(247,236,220,.65)}
+@media (max-width:860px){.custom{grid-template-columns:1fr}}
+
+/* ---------- Cómo pedir ---------- */
+.how .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+@media (max-width:860px){.how .wrap{grid-template-columns:1fr}}
+.photo{position:relative;border-radius:28px 180px 28px 28px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(42,28,23,.6);aspect-ratio:540/640;max-width:100%}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.sticker{position:absolute;right:-8px;bottom:36px;background:var(--caramel);color:#fff;padding:14px 20px;border-radius:16px;transform:rotate(-6deg);font-family:var(--f-display);font-style:italic;font-weight:700;font-size:22px;line-height:1;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);animation:wiggle 4s ease-in-out infinite}
+.sticker small{display:block;font-family:var(--f-body);font-style:normal;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:6px;font-weight:800}
+@keyframes wiggle{50%{transform:rotate(-2deg) translateY(-4px)}}
+.how h2{margin:16px 0 28px}
+.how ol{list-style:none;margin:0 0 32px;padding:0;counter-reset:s}
+.how li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;padding:20px 0;border-top:1px solid var(--line)}
+.how li::before{content:counter(s,decimal-leading-zero);font-weight:800;font-size:13px;color:var(--caramel);padding-top:8px}
+.how li h3{font-size:26px;font-weight:550}
+.how li p{margin:4px 0 0;color:var(--ink-soft)}
+
+/* ---------- Info ---------- */
+.info{background:var(--choco);color:var(--cream)}
+.info .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.info article{padding:48px 32px;border-left:1px solid rgba(247,236,220,.1)}
+.info article:first-child{border-left:0;padding-left:0}
+.info .ic{width:48px;height:48px;border-radius:14px;border:1px solid rgba(247,236,220,.25);display:grid;place-items:center;margin-bottom:28px;color:var(--rose)}
+.info .ic svg{width:22px;height:22px}
+.info h3{font-size:28px;font-weight:550;margin:10px 0 10px}
+.info p{margin:0;color:rgba(247,236,220,.65)}
+@media (max-width:860px){.info .wrap{grid-template-columns:1fr}.info article{border-left:0;border-top:1px solid rgba(247,236,220,.1);padding:36px 0}.info article:first-child{border-top:0}}
+
+/* ---------- Por qué + FAQ ---------- */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+@media (max-width:860px){.why{grid-template-columns:1fr}}
+.why article{background:var(--cream-2);border:1px solid var(--line);border-radius:24px;padding:30px}
+.why .big{font-family:var(--f-display);font-style:italic;font-size:54px;line-height:1;color:var(--caramel);font-weight:500}
+.why h3{font-size:24px;font-weight:650;margin:14px 0 8px}
+.why p{margin:0;color:var(--ink-soft)}
+.faq{max-width:820px;margin:0 auto}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:var(--f-display);font-size:23px;font-weight:550}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:34px;height:34px;flex:none;border-radius:50%;border:1.5px solid var(--caramel);position:relative;transition:transform .4s cubic-bezier(.3,1.5,.5,1),background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--caramel);transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--caramel)}
+.faq details[open] summary i::before,.faq details[open] summary i::after{background:#fff}
+.faq details p{margin:0 0 24px;color:var(--ink-soft);max-width:40em;animation:fadeUp .4s both}
+
+/* ---------- CTA final + footer ---------- */
+.final{background:var(--rose);color:var(--ink);text-align:center;position:relative;overflow:hidden}
+.final h2{margin:14px auto 18px;max-width:14em}
+.final p{font-family:var(--f-display);font-size:20px;margin:0 auto 30px;max-width:30em}
+.final .eyebrow{color:var(--caramel-deep)}
+.final .btn-caramel{background:var(--choco)}
+.final .btn-caramel:hover{background:var(--caramel-deep)}
+footer{background:var(--choco);color:rgba(247,236,220,.65);padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer .brand{color:var(--cream)}
+
+/* ---------- Carrito ---------- */
+.scrim{position:fixed;inset:0;background:rgba(31,21,18,.5);backdrop-filter:blur(3px);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--cream-2);z-index:80;transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:calc(20px + env(safe-area-inset-top,0px)) calc(22px + env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) 22px;box-shadow:-30px 0 60px -30px rgba(0,0,0,.4)}
+.drawer.on{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.drawer h2{font-size:32px;font-weight:750}
+.x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:20px;color:var(--ink)}
+.lines{flex:1;overflow:auto;padding:8px 0;margin:0;list-style:none}
+.lines li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.lines li span{min-width:0}
+.lines li b{display:block;font-family:var(--f-display);font-weight:600;font-size:18px}
+.lines li small{color:var(--ink-soft)}
+.empty{text-align:center;color:var(--ink-soft);padding:48px 12px}
+.empty strong{display:block;font-family:var(--f-display);font-size:24px;color:var(--ink);margin-bottom:6px}
+.drawer label{font-weight:700;font-size:14px;display:block;margin:14px 0 6px}
+.drawer textarea{width:100%;min-height:72px;border:1px solid var(--line);border-radius:14px;padding:12px;font:inherit;font-size:15px;background:#fff;color:var(--ink);resize:vertical}
+.send{width:100%;margin-top:14px;background:var(--wa);color:#073b16}
+.send[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.note{font-size:13px;color:var(--ink-soft);text-align:center;margin:10px 0 0}
+
+.fly{position:fixed;z-index:90;width:16px;height:16px;border-radius:50%;background:var(--caramel);pointer-events:none;box-shadow:0 0 0 4px rgba(184,104,63,.25)}
+
+/* Aparición al hacer scroll donde el navegador lo soporta */
+@supports (animation-timeline: view()){
+  .reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 5% entry 40%}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .squiggle path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="bear" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="31" fill="#f7ecdc"/>
+      <path d="M17 22c0-7 7-12 15-12s15 5 15 12z" fill="#fff" stroke="#e3a99b" stroke-width="1.5"/>
+      <circle cx="17" cy="27" r="6" fill="#b8683f"/><circle cx="47" cy="27" r="6" fill="#b8683f"/>
+      <circle cx="17" cy="27" r="3" fill="#e3a99b"/><circle cx="47" cy="27" r="3" fill="#e3a99b"/>
+      <ellipse cx="32" cy="38" rx="16" ry="14" fill="#b8683f"/>
+      <ellipse cx="32" cy="43" rx="7" ry="5.5" fill="#f3dccb"/>
+      <circle cx="26" cy="35" r="2" fill="#1f1512"/><circle cx="38" cy="35" r="2" fill="#1f1512"/>
+      <ellipse cx="32" cy="41" rx="2.4" ry="1.8" fill="#1f1512"/>
+      <circle cx="21" cy="41" r="2.2" fill="#e3a99b" opacity=".8"/><circle cx="43" cy="41" r="2.2" fill="#e3a99b" opacity=".8"/>
+    </symbol>
+    <symbol id="i-cookie" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="#c98a52"/><circle cx="50" cy="50" r="38" fill="none" stroke="#a96d3b" stroke-width="4"/><g fill="#3b2219"><circle cx="36" cy="38" r="6"/><circle cx="60" cy="33" r="5"/><circle cx="64" cy="58" r="6"/><circle cx="42" cy="64" r="5"/><circle cx="51" cy="49" r="4"/></g></symbol>
+    <symbol id="i-tarta" viewBox="0 0 100 100"><path d="M14 52h72l-8 26H22z" fill="#d9a35c"/><path d="M14 52h72" stroke="#b07a3a" stroke-width="5"/><path d="M18 52c0-10 14-18 32-18s32 8 32 18z" fill="#f6d36a"/><path d="M30 40c6-12 12-12 20-2 8-10 14-10 20 2" fill="#fff8e6"/></symbol>
+    <symbol id="i-torta" viewBox="0 0 100 100"><rect x="18" y="46" width="64" height="34" rx="6" fill="#f4c2bb"/><rect x="18" y="62" width="64" height="6" fill="#e3a99b"/><path d="M18 50c6 6 10 6 16 0s10-6 16 0 10 6 16 0 10-6 16 0V46H18z" fill="#fff"/><rect x="47" y="24" width="6" height="22" rx="2" fill="#a9c08b"/><path d="M50 12c5 6 5 10 0 12-5-2-5-6 0-12z" fill="#f6b04c"/></symbol>
+    <symbol id="i-budin" viewBox="0 0 100 100"><path d="M16 46h68l-6 34H22z" fill="#e2b26a"/><path d="M16 46c4-16 18-22 34-22s30 6 34 22z" fill="#c98a52"/><path d="M24 40c8 4 14-2 22 2s16-2 22 2 10-2 12 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-alfajor" viewBox="0 0 100 100"><ellipse cx="50" cy="64" rx="36" ry="12" fill="#6b3d2a"/><rect x="14" y="48" width="72" height="12" fill="#f0dcc0"/><ellipse cx="50" cy="48" rx="36" ry="12" fill="#7a4632"/><ellipse cx="50" cy="46" rx="22" ry="6" fill="#8f5640"/></symbol>
+    <symbol id="i-box" viewBox="0 0 100 100"><rect x="16" y="40" width="68" height="42" rx="4" fill="#d9b48a"/><path d="M12 32h76v12H12z" fill="#c69b6b"/><rect x="45" y="32" width="10" height="50" fill="#e3a99b"/><path d="M50 32c-10-14-22-10-16-2 3 4 16 2 16 2zm0 0c10-14 22-10 16-2-3 4-16 2-16 2z" fill="#e3a99b"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Azúcar y Amor, inicio">
+      <svg class="bear" aria-hidden="true"><use href="#bear"/></svg>
+      <span class="brand-name"><strong>Azúcar &amp; Amor</strong><small>Pastelería artesanal</small></span>
+    </a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#menu">Menú</a>
+      <a href="#tortas">Tortas</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Ver mi pedido"><span class="lbl">Mi pedido</span><span class="count" id="count">0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <canvas id="sugar" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="eyebrow" style="color:var(--rose)">Zona Oeste · Hecho a pedido</div>
+        <h1>
+          <span class="w">Momentos</span> <span class="w">más</span> <span class="w">dulces,</span>
+          <span class="soft"><span class="w">sonrisas</span> <span class="w">más grandes.</span>
+            <svg class="squiggle" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18c40-14 70 10 110 0s70-14 110 0 70 12 110 0 70-14 110 0 60 10 150-4"/></svg>
+          </span>
+        </h1>
+        <p class="lead">Tortas, cookies, tartas, budines, alfajores y boxes hechos para festejar, regalar, compartir o darse un gusto.</p>
+        <div class="ctas">
+          <a class="btn btn-caramel" href="#menu">Explorar el menú <span class="arr">→</span></a>
+          <a class="btn btn-line wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero contarles una idea para una torta personalizada." href="#" target="_blank" rel="noopener">Contanos tu idea</a>
+        </div>
+        <div class="facts"><span>100% artesanal</span><span>Tortas personalizadas</span><span>Envío o retiro en Zona Oeste</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="arch-shadow"></div>
+        <div class="arch"><img src="hero.jpg" alt="Torta de tres pisos con frutillas, arándanos y merengue, rodeada de cookies, brownies, tartaletas y macarons"></div>
+        <svg class="seal" viewBox="0 0 132 132" aria-hidden="true">
+          <defs><path id="ring" d="M66 66m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs>
+          <circle cx="66" cy="66" r="64" fill="#f7ecdc"/>
+          <text font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="10.5" fill="#8f4a29"><textPath href="#ring" textLength="306" lengthAdjust="spacing">HECHO CON AMOR · 100% ARTESANAL · </textPath></text>
+        </svg>
+        <div class="seal-core"><span>hecho<br>a mano</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band-track">
+      <span>Tortas personalizadas</span><span>Cookies</span><span>Tartas</span><span>Budines</span><span>Alfajores</span><span>Boxes</span>
+      <span>Tortas personalizadas</span><span>Cookies</span><span>Tartas</span><span>Budines</span><span>Alfajores</span><span>Boxes</span>
+    </div>
+  </div>
+
+  <section class="block" id="menu">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Elegí lo que te gusta</div>
+          <h2 style="margin-top:16px">Nuestro menú, <em class="sweet">a tu manera.</em></h2>
+        </div>
+        <p>Filtrá por categoría, elegí cantidades y armá tu pedido. Te confirmamos disponibilidad y precio final por WhatsApp.</p>
+      </div>
+      <div class="filters" role="toolbar" aria-label="Filtrar el menú" id="filters"></div>
+      <div id="catalog"></div>
+    </div>
+  </section>
+
+  <section class="block" id="tortas" style="padding-top:0">
+    <div class="wrap">
+      <div class="custom reveal">
+        <div class="intro">
+          <div class="eyebrow">Una torta, una historia</div>
+          <h2>Tortas <em>personalizadas.</em></h2>
+          <p>No se agregan como un producto común porque cada diseño se piensa y se cotiza especialmente para vos.</p>
+          <a class="btn btn-caramel wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero pedir una torta personalizada. Fecha: … / Personas: … / Ocasión: …" href="#" target="_blank" rel="noopener">Pedir mi torta <span class="arr">→</span></a>
+        </div>
+        <ol class="steps">
+          <li><span class="n">1</span><h3>Contanos el plan</h3><p>Fecha, cantidad de personas, ocasión y una referencia si ya tenés una idea.</p></li>
+          <li><span class="n">2</span><h3>Definimos cada detalle</h3><p>Elegimos tamaño, sabor, relleno, colores, estilo y nivel de decoración.</p></li>
+          <li><span class="n">3</span><h3>Recibís la propuesta</h3><p>Te confirmamos disponibilidad, presupuesto y la seña para reservar la fecha.</p></li>
+          <li><span class="n">4</span><h3>Coordinamos la entrega</h3><p>Acordamos día, horario y envío o retiro en Zona Oeste.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block how" id="como-pedir" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div class="reveal" style="position:relative">
+        <div class="photo"><img src="pedido.jpg" alt="Torta decorada con frutos rojos y flores de crema junto a una caja de brownies, cookies y tartaletas" loading="lazy"></div>
+        <div class="sticker">De tu idea<small>a la mesa</small></div>
+      </div>
+      <div>
+        <div class="eyebrow">Cómo pedir</div>
+        <h2>Simple, claro y <em class="sweet">personalizado.</em></h2>
+        <ol>
+          <li><div><h3>Armá tu selección</h3><p>Recorré las secciones y sumá al pedido los productos y cantidades que querés.</p></div></li>
+          <li><div><h3>Enviala por WhatsApp</h3><p>Recibimos la lista con las cantidades y te confirmamos precio y disponibilidad.</p></div></li>
+          <li><div><h3>Coordinamos la entrega</h3><p>Acordamos la fecha y el envío o retiro en Zona Oeste.</p></div></li>
+        </ol>
+        <button class="btn btn-caramel" type="button" id="openCart2">Ver mi pedido <span class="arr">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="wrap">
+      <article class="reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
+        <div class="eyebrow">Delivery</div>
+        <h3>El envío se cotiza según la zona.</h3>
+        <p>Decinos tu localidad y te confirmamos el costo junto con el pedido.</p>
+      </article>
+      <article class="reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M2 9h20M12 9v12M12 9C9 3 5 5 7 8m5 1c3-6 7-4 5-1"/></svg></div>
+        <div class="eyebrow">Un detalle especial</div>
+        <h3>¿Es para regalo? Avisanos.</h3>
+        <p>Podemos tenerlo en cuenta al definir la presentación y el mensaje.</p>
+      </article>
+      <article class="reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div class="eyebrow">Disponibilidad</div>
+        <h3>Pedí con anticipación.</h3>
+        <p>Cuanto antes nos escribas, más posibilidades hay de reservar tu fecha.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="eyebrow">Por qué elegirnos</div>
+      <h2 style="margin-top:16px">Hecho con técnica. <em class="sweet">Entregado con amor.</em></h2>
+      <div class="why">
+        <article class="reveal"><div class="big">a pedido</div><h3>Nada sale de una heladera de exhibición</h3><p>Cada pedido se prepara para tu fecha, así llega fresco.</p></article>
+        <article class="reveal"><div class="big">a medida</div><h3>Diseños pensados para vos</h3><p>Tamaño, sabor, colores y decoración se definen con vos, paso a paso.</p></article>
+        <article class="reveal"><div class="big">a un mensaje</div><h3>Atención directa por WhatsApp</h3><p>Hablás con quien prepara tu pedido y resolvés todo en un mismo chat.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="preguntas" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div style="text-align:center;margin-bottom:40px">
+        <div class="eyebrow">Preguntas frecuentes</div>
+        <h2 style="margin-top:16px">Todo lo que <em class="sweet">querés saber.</em></h2>
+      </div>
+      <div class="faq">
+        <details name="faq"><summary>¿Hacen envíos? <i aria-hidden="true"></i></summary><p>Sí. El envío se cotiza según tu localidad y te confirmamos el costo junto con el pedido. También podés retirar en Zona Oeste.</p></details>
+        <details name="faq"><summary>¿Con cuánta anticipación tengo que pedir? <i aria-hidden="true"></i></summary><p>Cuanto antes, mejor: trabajamos a pedido y las fechas se reservan por orden de llegada. Para tortas personalizadas, escribinos apenas tengas la fecha.</p></details>
+        <details name="faq"><summary>¿Cómo reservo una torta personalizada? <i aria-hidden="true"></i></summary><p>Nos contás fecha, cantidad de personas y la idea. Te enviamos la propuesta con el presupuesto y la seña para reservar la fecha.</p></details>
+        <details name="faq"><summary>¿Los precios del menú son finales? <i aria-hidden="true"></i></summary><p>Te confirmamos el precio final y la disponibilidad por WhatsApp cuando recibimos tu pedido.</p></details>
+        <details name="faq"><summary>¿Puedo pedirlo para regalo? <i aria-hidden="true"></i></summary><p>¡Claro! Avisanos y lo tenemos en cuenta para la presentación y el mensaje.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block final">
+    <div class="wrap">
+      <div class="eyebrow">¿Lo charlamos?</div>
+      <h2>Tu próximo festejo empieza <em style="font-style:italic;font-weight:420">acá.</em></h2>
+      <p>Escribinos por WhatsApp y armamos juntos algo rico para ese día.</p>
+      <a class="btn btn-caramel wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero hacer una consulta." href="#" target="_blank" rel="noopener">Escribinos por WhatsApp <span class="arr">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><svg class="bear" aria-hidden="true"><use href="#bear"/></svg><span class="brand-name"><strong>Azúcar &amp; Amor</strong><small>Pastelería artesanal</small></span></a>
+    <span>Zona Oeste · Hecho a pedido</span>
+    <a href="#inicio" style="text-decoration:none">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Mi pedido" aria-hidden="true">
+  <header><h2>Mi pedido</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar">×</button></header>
+  <ul class="lines" id="lines"></ul>
+  <label for="orderNote">¿Algún detalle? Fecha, localidad, si es para regalo…</label>
+  <textarea id="orderNote" placeholder="Ej.: Para el sábado 14, envío a Morón. Es para regalo."></textarea>
+  <a class="btn send" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
+  <p class="note">Te confirmamos precio final y disponibilidad por WhatsApp.</p>
+</aside>
+
+<script>
+(function(){
+  // Número de WhatsApp (formato internacional, sin + ni espacios). Ej.: "5491112345678"
+  var WA = "";
+  function waLink(msg){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg); }
+  document.querySelectorAll(".wa-direct").forEach(function(a){ a.href = waLink(a.dataset.msg); });
+
+  var ICON = {cookies:"i-cookie", tartas:"i-tarta", tortas:"i-torta", budines:"i-budin", alfajores:"i-alfajor", boxes:"i-box"};
+  var PIC = {cookies:"p-cookie", tartas:"p-tarta", tortas:"p-torta", budines:"p-budin", alfajores:"p-alfajor", boxes:"p-box"};
+  var CATS = [
+    {id:"cookies", name:"Cookies", desc:"Grandes, tiernas por dentro y con sabores para elegir.", items:[
+      {n:"Cookie clásica", d:"Con chips de chocolate semiamargo.", tag:"Favorita"},
+      {n:"Cookie doble chocolate", d:"Masa de cacao con trozos de chocolate."},
+      {n:"Cookie red velvet", d:"Con chips de chocolate blanco."},
+      {n:"Cookie de pistacho", d:"Con pistachos tostados."}]},
+    {id:"tartas", name:"Tartas y cuadraditos", desc:"Para la merienda, la mesa dulce o para compartir.", items:[
+      {n:"Lemon pie", d:"Crema de limón y merengue tostado."},
+      {n:"Brownie", d:"Húmedo, con nueces."},
+      {n:"Tarta frutal", d:"Crema pastelera y frutas de estación."},
+      {n:"Cuadrado de coco y dulce de leche", d:"Base de masa sablée."}]},
+    {id:"tortas", name:"Tortas clásicas", desc:"Las de siempre, para cualquier festejo.", items:[
+      {n:"Chocotorta", d:"Galletitas de chocolate, dulce de leche y queso crema.", tag:"Clásica"},
+      {n:"Torta Rogel", d:"Capas finas y mucho dulce de leche."},
+      {n:"Torta de frutillas y crema", d:"Bizcochuelo, crema y frutillas frescas."}]},
+    {id:"budines", name:"Budines y muffins", desc:"Para acompañar el mate o el café.", items:[
+      {n:"Budín de limón", d:"Con glaseado de limón."},
+      {n:"Budín marmolado", d:"Vainilla y chocolate."},
+      {n:"Muffins", d:"Por media docena, sabores surtidos."}]},
+    {id:"alfajores", name:"Alfajores", desc:"Rellenos con dulce de leche.", items:[
+      {n:"Alfajores de maicena", d:"Con coco rallado."},
+      {n:"Alfajores de chocolate", d:"Bañados en chocolate semiamargo."}]},
+    {id:"boxes", name:"Boxes", desc:"Para regalar o darse un gusto.", items:[
+      {n:"Box desayuno", d:"Una selección dulce para empezar el día.", tag:"Para regalar"},
+      {n:"Box merienda", d:"Cookies, cuadraditos y budín para compartir."}]}
+  ];
+
+  var cart = {}; // key -> {n, cat, q}
+  var catalog = document.getElementById("catalog"), filters = document.getElementById("filters");
+
+  function chip(id, label, on){
+    var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = label;
+    b.setAttribute("aria-pressed", on ? "true" : "false"); b.dataset.f = id; filters.appendChild(b);
+  }
+  chip("all", "Todo el menú", true);
+  CATS.forEach(function(c){ chip(c.id, c.name, false); });
+
+  CATS.forEach(function(c){
+    var sec = document.createElement("div"); sec.className = "cat"; sec.dataset.cat = c.id;
+    sec.innerHTML = '<div class="cat-head"><h3>' + c.name + '</h3><small>' + c.items.length + (c.items.length === 1 ? " opción" : " opciones") + '</small></div><p class="cat-desc">' + c.desc + '</p><div class="grid"></div>';
+    var grid = sec.querySelector(".grid");
+    catalog.appendChild(sec);
+    c.items.forEach(function(it, i){
+      var key = c.id + "-" + i;
+      var card = document.createElement("article"); card.className = "item reveal";
+      card.innerHTML = '<div class="pic ' + PIC[c.id] + '">' + (it.tag ? '<span class="tag">' + it.tag + '</span>' : '') +
+        '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#' + ICON[c.id] + '"/></svg></div>' +
+        '<div class="body"><h4></h4><p></p><div class="row"><span class="price">Precio a confirmar</span><span class="ctrl" data-key="' + key + '"></span></div></div>';
+      card.querySelector("h4").textContent = it.n; card.querySelector("p").textContent = it.d;
+      grid.appendChild(card);
+      cart[key] = {n: it.n, cat: c.name, q: 0};
+      renderCtrl(key);
+    });
+  });
+
+  function renderCtrl(key){
+    var el = document.querySelector('.ctrl[data-key="' + key + '"]'); if (!el) return;
+    var q = cart[key].q;
+    if (!q) el.innerHTML = '<button class="add" type="button" data-act="add" data-key="' + key + '">Agregar +</button>';
+    else el.innerHTML = '<span class="stepper"><button type="button" data-act="dec" data-key="' + key + '" aria-label="Quitar uno">−</button><output>' + q + '</output><button type="button" data-act="inc" data-key="' + key + '" aria-label="Agregar uno">+</button></span>';
+  }
+
+  filters.addEventListener("click", function(e){
+    var b = e.target.closest(".chip"); if (!b) return;
+    filters.querySelectorAll(".chip").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    var f = b.dataset.f;
+    document.querySelectorAll(".cat").forEach(function(s){ s.hidden = !(f === "all" || s.dataset.cat === f); });
+    b.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
+  });
+
+  var countEl = document.getElementById("count"), cartBtn = document.getElementById("cartBtn");
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function fly(from){
+    if (reduce) return;
+    var a = from.getBoundingClientRect(), b = cartBtn.getBoundingClientRect();
+    var d = document.createElement("div"); d.className = "fly"; document.body.appendChild(d);
+    var x0 = a.left + a.width / 2 - 8, y0 = a.top + a.height / 2 - 8, x1 = b.left + b.width - 22, y1 = b.top + b.height / 2 - 8;
+    d.animate([
+      {transform:"translate(" + x0 + "px," + y0 + "px) scale(1)"},
+      {transform:"translate(" + ((x0 + x1) / 2) + "px," + (Math.min(y0, y1) - 120) + "px) scale(1.3)", offset:.5},
+      {transform:"translate(" + x1 + "px," + y1 + "px) scale(.5)", opacity:.6}
+    ], {duration:700, easing:"cubic-bezier(.5,0,.5,1)"}).onfinish = function(){
+      d.remove(); cartBtn.classList.remove("bump"); void cartBtn.offsetWidth; cartBtn.classList.add("bump");
+    };
+  }
+
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("[data-act]"); if (!b) return;
+    var key = b.dataset.key, act = b.dataset.act;
+    if (act === "add" || act === "inc"){ cart[key].q++; fly(b); }
+    if (act === "dec"){ cart[key].q = Math.max(0, cart[key].q - 1); }
+    renderCtrl(key); renderCart();
+  });
+
+  var lines = document.getElementById("lines"), send = document.getElementById("send"), note = document.getElementById("orderNote");
+  function renderCart(){
+    var total = 0, html = "";
+    Object.keys(cart).forEach(function(k){
+      var it = cart[k]; if (!it.q) return; total += it.q;
+      html += '<li><span><b>' + it.n + '</b><small>' + it.cat + '</small></span><span class="stepper"><button type="button" data-act="dec" data-key="' + k + '" aria-label="Quitar uno">−</button><output>' + it.q + '</output><button type="button" data-act="inc" data-key="' + k + '" aria-label="Agregar uno">+</button></span></li>';
+    });
+    lines.innerHTML = html || '<li class="empty" style="display:block;border:0"><strong>Tu pedido está vacío</strong>Sumá productos desde el menú y te aparecen acá.</li>';
+    countEl.textContent = total;
+    send.setAttribute("aria-disabled", total ? "false" : "true");
+    updateSend();
+  }
+  function updateSend(){
+    var msg = "¡Hola Azúcar & Amor! Quiero hacer este pedido:\n";
+    Object.keys(cart).forEach(function(k){ var it = cart[k]; if (it.q) msg += "• " + it.q + " × " + it.n + "\n"; });
+    if (note.value.trim()) msg += "\nDetalles: " + note.value.trim();
+    send.href = waLink(msg);
+  }
+  note.addEventListener("input", updateSend);
+
+  var drawer = document.getElementById("drawer"), scrim = document.getElementById("scrim");
+  function openCart(){ drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false"); }
+  function closeCart(){ drawer.classList.remove("on"); scrim.classList.remove("on"); drawer.setAttribute("aria-hidden", "true"); }
+  cartBtn.addEventListener("click", openCart);
+  document.getElementById("openCart2").addEventListener("click", openCart);
+  document.getElementById("closeCart").addEventListener("click", closeCart);
+  scrim.addEventListener("click", closeCart);
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeCart(); });
+  renderCart();
+
+  // Lluvia de azúcar y granas en el hero
+  var cv = document.getElementById("sugar"), ctx = cv.getContext("2d"), hero = cv.parentElement;
+  var COLORS = ["#e3a99b", "#f7ecdc", "#b8683f", "#a9c08b", "#f6d36a"], bits = [], W, H, dpr;
+  function size(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = hero.clientWidth; H = hero.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function make(y){
+    return {x:Math.random() * W, y:y == null ? Math.random() * H : y, l:4 + Math.random() * 7, w:2.2 + Math.random() * 1.6,
+      r:Math.random() * Math.PI, vr:(Math.random() - .5) * .04, vy:.25 + Math.random() * .55, sway:Math.random() * 6.28,
+      c:COLORS[Math.floor(Math.random() * COLORS.length)], a:.35 + Math.random() * .45};
+  }
+  size();
+  var N = Math.round(Math.min(70, W / 16));
+  for (var i = 0; i < N; i++) bits.push(make());
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    bits.forEach(function(b){
+      ctx.save(); ctx.globalAlpha = b.a; ctx.translate(b.x, b.y); ctx.rotate(b.r);
+      ctx.fillStyle = b.c; ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(-b.l / 2, -b.w / 2, b.l, b.w, b.w / 2); else ctx.rect(-b.l / 2, -b.w / 2, b.l, b.w);
+      ctx.fill(); ctx.restore();
+    });
+  }
+  function tick(){
+    bits.forEach(function(b, i){
+      b.y += b.vy; b.sway += .015; b.x += Math.sin(b.sway) * .3; b.r += b.vr;
+      if (b.y > H + 10) bits[i] = make(-10);
+    });
+    draw(); raf = requestAnimationFrame(tick);
+  }
+  var raf;
+  window.addEventListener("resize", function(){ size(); draw(); });
+  if (reduce) draw(); else tick();
+  document.addEventListener("visibilitychange", function(){
+    if (reduce) return;
+    if (document.hidden) cancelAnimationFrame(raf); else tick();
+  });
+})();
+</script>
+
+</body>
+</html>
