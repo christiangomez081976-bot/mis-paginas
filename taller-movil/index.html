@@ -27,6 +27,12 @@
   "telephone": "+54 9 11 4915-6110",
   "address": { "@type": "PostalAddress", "addressCountry": "AR" },
   "sameAs": ["https://share.google/uNMfP7MrU2tkia90Y"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "08:00",
+    "closes": "20:00"
+  }],
   "brand": ["BMW", "Mercedes-Benz", "Audi", "Toyota", "Honda", "Ford", "Renault", "Chevrolet", "Volkswagen", "Peugeot", "Citroën"]
 }
 </script>
@@ -257,6 +263,50 @@ section.block{padding-block:clamp(72px,10vw,128px)}
 .maps .stars{color:var(--red);font-size:20px;margin-left:auto;transition:transform .3s}
 .maps:hover .stars{transform:scale(1.15)}
 
+/* Horarios (en la tarjeta de contacto) */
+.hours{display:grid;gap:10px;padding-top:18px;border-top:1px solid var(--steel)}
+.hours-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.open-now{font-family:var(--f-mono);font-size:12px;display:inline-flex;align-items:center;gap:8px;padding:5px 10px;border:1px solid var(--steel);white-space:nowrap}
+.open-now i{width:8px;height:8px;border-radius:50%;background:var(--chalk-dim)}
+.open-now.on i{background:var(--wa);box-shadow:0 0 0 0 var(--wa);animation:pingG 1.6s infinite}
+@keyframes pingG{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wa) 70%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.hours dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-size:15px}
+.hours dt{color:var(--chalk-dim)}
+.hours dd{margin:0;font-family:var(--f-mono);font-size:14px;font-variant-numeric:tabular-nums}
+.hours .today{color:var(--chalk);font-weight:700}
+.hours .today + dd{color:var(--red)}
+
+/* Galería de trabajos */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;grid-auto-flow:dense;gap:10px}
+.shot{position:relative;margin:0;overflow:hidden;background:var(--ink-2);border:1px solid var(--steel);cursor:zoom-in;padding:0;color:inherit;font:inherit;text-align:left}
+.shot.tall{grid-row:span 2}
+.shot.wide{grid-column:span 2}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.85)}
+.shot:hover img,.shot:focus-visible img{transform:scale(1.09);filter:saturate(1.1)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(13,14,16,.85),transparent 45%);opacity:.7;transition:opacity .4s}
+.shot:hover::after{opacity:1}
+.shot span{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:10px;transform:translateY(6px);opacity:.85;transition:transform .4s,opacity .4s}
+.shot span::before{content:"";width:18px;height:2px;background:var(--red);transition:width .4s}
+.shot:hover span{transform:none;opacity:1}
+.shot:hover span::before{width:34px}
+.shot::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--red);z-index:2;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.shot:hover::before{transform:scaleX(1)}
+@media (max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
+@media (max-width:480px){.gallery{grid-auto-rows:140px;gap:8px}}
+
+/* Visor de fotos */
+dialog.viewer{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;color:var(--chalk)}
+dialog.viewer::backdrop{background:rgba(5,5,6,.92);backdrop-filter:blur(6px)}
+dialog.viewer[open]{display:grid;place-items:center;animation:fadeUp .35s both}
+.viewer figure{margin:0;display:grid;gap:14px;justify-items:center;padding:56px 16px 24px}
+.viewer img{max-width:min(92vw,1100px);max-height:calc(100dvh - 150px);object-fit:contain;border:1px solid var(--steel)}
+.viewer figcaption{font-family:var(--f-mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk-dim)}
+.viewer button{position:fixed;background:var(--ink-2);color:var(--chalk);border:1px solid var(--steel);width:48px;height:48px;font-size:22px;cursor:pointer;display:grid;place-items:center;transition:border-color .25s,background .25s}
+.viewer button:hover{border-color:var(--red);background:var(--red)}
+.viewer .x{top:calc(14px + env(safe-area-inset-top,0px));right:14px}
+.viewer .prev{left:14px;top:50%;transform:translateY(-50%)}
+.viewer .next{right:14px;top:50%;transform:translateY(-50%)}
+
 footer{padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--steel)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 footer small{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk-dim)}
@@ -302,6 +352,7 @@ footer a.up:hover{color:var(--chalk)}
     <nav class="links" aria-label="Secciones">
       <a href="#servicios">Servicios</a>
       <a href="#metodo">Cómo trabajo</a>
+      <a href="#trabajos">Trabajos</a>
       <a href="#marcas">Marcas</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -457,6 +508,36 @@ footer a.up:hover{color:var(--chalk)}
     </div>
   </section>
 
+  <section class="block" id="trabajos" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Trabajos reales</div>
+          <h2 style="margin-top:20px">Manos <span class="red">en el motor.</span></h2>
+        </div>
+        <p>Autos, utilitarios y hasta maquinaria pesada. Tocá una foto para verla en grande.</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-02.jpg" alt="Christian trabajando en el motor de una máquina" loading="lazy" width="554" height="1200"><span>Manos a la obra</span></button>
+        <button class="shot wide reveal" type="button"><img src="fotos/trabajo-04.jpg" alt="Dos utilitarios con el capó abierto" loading="lazy" width="1200" height="554"><span>Utilitarios</span></button>
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-03.jpg" alt="Manipulador telescópico JCB en un galpón" loading="lazy" width="675" height="1200"><span>Maquinaria pesada</span></button>
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-07.jpg" alt="BMW con el capó abierto" loading="lazy" width="554" height="1200"><span>Alta gama</span></button>
+        <button class="shot wide reveal" type="button"><img src="fotos/trabajo-09.jpg" alt="Escáner de diagnóstico conectado al vehículo" loading="lazy" width="1200" height="554"><span>Diagnóstico con escáner</span></button>
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-01.jpg" alt="Motor abierto con la distribución a la vista" loading="lazy" width="554" height="1200"><span>Motor abierto</span></button>
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-05.jpg" alt="Auto en reparación con herramientas y repuestos en el piso" loading="lazy" width="554" height="1200"><span>Reparación</span></button>
+        <button class="shot wide reveal" type="button"><img src="fotos/trabajo-06.jpg" alt="Vano motor de un auto rojo" loading="lazy" width="1200" height="554"><span>Mecánica general</span></button>
+        <button class="shot tall reveal" type="button"><img src="fotos/trabajo-08.jpg" alt="Auto rojo con el capó abierto" loading="lazy" width="554" height="1200"><span>Revisión</span></button>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="viewer" id="viewer" aria-label="Foto de trabajo">
+    <figure><img id="viewerImg" alt=""><figcaption id="viewerCap"></figcaption></figure>
+    <button class="x" type="button" aria-label="Cerrar">✕</button>
+    <button class="prev" type="button" aria-label="Foto anterior">←</button>
+    <button class="next" type="button" aria-label="Foto siguiente">→</button>
+  </dialog>
+
   <section class="block" id="marcas" style="padding-top:0">
     <div class="wrap head" style="margin-bottom:40px">
       <div>
@@ -493,6 +574,13 @@ footer a.up:hover{color:var(--chalk)}
         <span class="lbl">WhatsApp</span>
         <div class="phone"><span id="phone">11 4915-6110</span><button class="copy" id="copy" type="button">Copiar</button></div>
         <a class="btn btn-wa wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener"><svg style="width:22px;height:22px"><use href="#wa"/></svg> Escribime ahora</a>
+        <div class="hours">
+          <div class="hours-top"><span class="lbl">Horarios</span><span class="open-now" id="openNow" hidden><i></i><span></span></span></div>
+          <dl>
+            <dt data-days="1,2,3,4,5,6">Lunes a sábado</dt><dd>8 a 20 h</dd>
+            <dt data-days="0">Domingo</dt><dd>Cerrado</dd>
+          </dl>
+        </div>
         <a class="maps" href="https://share.google/uNMfP7MrU2tkia90Y" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
           <span><b>Taller Móvil en Google</b><small>Mirá las opiniones o dejá la tuya</small></span>
@@ -535,6 +623,46 @@ footer a.up:hover{color:var(--chalk)}
   function selectPhone(){
     var r = document.createRange(); r.selectNodeContents(document.getElementById("phone"));
     var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+
+  // Horarios: día de hoy y "abierto ahora" (hora de Argentina)
+  try {
+    var parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Argentina/Buenos_Aires", weekday: "short", hour: "numeric", hour12: false }).formatToParts(new Date());
+    var wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[parts.find(function(p){ return p.type === "weekday"; }).value];
+    var hr = parseInt(parts.find(function(p){ return p.type === "hour"; }).value, 10) % 24;
+    document.querySelectorAll(".hours dt").forEach(function(dt){
+      if (dt.dataset.days.split(",").indexOf(String(wd)) > -1) dt.classList.add("today");
+    });
+    var open = wd >= 1 && wd <= 6 && hr >= 8 && hr < 20, chip = document.getElementById("openNow");
+    chip.querySelector("span").textContent = open ? "Abierto ahora" : "Cerrado ahora";
+    if (open) chip.classList.add("on");
+    chip.hidden = false;
+  } catch(e){}
+
+  // Galería con visor
+  var shots = Array.prototype.slice.call(document.querySelectorAll("#gallery .shot"));
+  var viewer = document.getElementById("viewer"), vImg = document.getElementById("viewerImg"), vCap = document.getElementById("viewerCap"), cur = 0;
+  function show(i){
+    cur = (i + shots.length) % shots.length;
+    var img = shots[cur].querySelector("img");
+    vImg.src = img.src; vImg.alt = img.alt; vCap.textContent = (cur + 1) + " / " + shots.length + " · " + shots[cur].querySelector("span").textContent;
+  }
+  if (viewer.showModal){
+    shots.forEach(function(s, i){ s.addEventListener("click", function(){ show(i); viewer.showModal(); }); });
+    viewer.querySelector(".x").addEventListener("click", function(){ viewer.close(); });
+    viewer.querySelector(".prev").addEventListener("click", function(){ show(cur - 1); });
+    viewer.querySelector(".next").addEventListener("click", function(){ show(cur + 1); });
+    viewer.addEventListener("click", function(e){ if (e.target === viewer || e.target.tagName === "FIGURE") viewer.close(); });
+    viewer.addEventListener("keydown", function(e){
+      if (e.key === "ArrowLeft") show(cur - 1);
+      if (e.key === "ArrowRight") show(cur + 1);
+    });
+    var tx = null;
+    viewer.addEventListener("touchstart", function(e){ tx = e.touches[0].clientX; }, { passive: true });
+    viewer.addEventListener("touchend", function(e){
+      if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    });
   }
 
   // Tacómetro

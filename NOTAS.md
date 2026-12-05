@@ -16,7 +16,9 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Publicado: https://tallermovilchristian.com.ar (también taller-movil.christiangomez081976.workers.dev; Worker `taller-movil`, Root directory `taller-movil`).
 - Vista previa en Claude: https://claude.ai/artifact/5g5sBDmcKrBbMHvfp2BTWM
 - Ficha de Google: https://share.google/uNMfP7MrU2tkia90Y (enlazada en contacto y en sameAs).
-- Pendiente (Christian lo pasa después): zonas de atención, horarios, fotos de trabajos, opiniones, redes.
+- Horarios (de la ficha de Google): lunes a sábado 8 a 20 h, domingo cerrado. En la tarjeta de contacto, con aviso "Abierto/Cerrado ahora" según la hora de Argentina, y en el JSON-LD.
+- Galería "Trabajos" (entre Cómo trabajo y Marcas): 9 fotos de la ficha de Google en `taller-movil/fotos/` (achicadas a 1200 px), con visor al tocar.
+- Pendiente (Christian lo pasa después): zonas de atención, opiniones, redes.
 
 ### Azúcar & Amor (`azucar-y-amor/`)
 - Pastelería artesanal, Zona Oeste. Estilo: chocolate + crema + caramelo, lluvia de granas, carrito que arma el pedido para WhatsApp.
