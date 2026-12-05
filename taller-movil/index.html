@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Taller Móvil">
-<meta property="og:title" content="Taller Móvil | Mecánica a domicilio">
+<meta property="og:title" content="Taller Móvil | Mecánico a domicilio">
 <meta property="og:description" content="Diagnóstico y reparación donde estés. Pedí tu turno por WhatsApp.">
 <meta property="og:url" content="https://tallermovilchristian.com.ar/">
 <meta property="og:image" content="https://tallermovilchristian.com.ar/og.png">
@@ -18,8 +18,65 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Qué es un mecánico a domicilio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Es un mecánico que va hasta donde está tu vehículo, en tu casa, tu trabajo o donde quedó, para revisarlo y repararlo ahí. Te ahorrás llevar el auto al taller, esperar y volver a buscarlo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué trabajos de mecánica a domicilio hacés?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Diagnóstico de fallas mecánicas y electrónicas, mantenimiento, distribución, frenos, suspensión y reparaciones generales. Si un trabajo necesita otro tipo de equipamiento, te lo explico antes de avanzar."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo pido un mecánico a domicilio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Escribime por WhatsApp al 11 4915-6110, contame qué le pasa al vehículo y dónde está. Coordinamos día y horario para la revisión."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Trabajás con autos de alta gama?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Tengo experiencia con vehículos premium como BMW, Mercedes-Benz y Audi, además de marcas como Toyota, Ford, Volkswagen, Renault, Chevrolet, Peugeot, Honda y Citroën."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Atendés utilitarios y flotas de empresa?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Atiendo utilitarios, vehículos comerciales y unidades de empresa. Al ir hasta donde está la unidad, pasa menos tiempo parada."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Me explicás qué tiene el auto antes de arreglarlo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Siempre. Primero reviso y te explico qué tiene, qué trabajo necesita y por qué. Recién ahí avanzamos."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "AutoRepair",
+  "alternateName": ["Mecánico a domicilio", "Mecánica a domicilio", "Taller mecánico móvil"],
   "name": "Taller Móvil",
   "description": "Mecánica profesional a domicilio: diagnóstico, mecánica general, vehículos de alta gama y flotas.",
   "url": "https://tallermovilchristian.com.ar/",
@@ -47,8 +104,8 @@ document.addEventListener('click', function (e) {
   if (link) gtag('event', 'conversion', { 'send_to': 'AW-18397959685/zwrBCPL2iOQcEIWs6sRE' });
 });
 </script>
-<title>Taller Móvil | Mecánica a domicilio</title>
-<meta name="description" content="Mecánica profesional a domicilio. Diagnóstico y reparación donde estés.">
+<title>Mecánico a domicilio | Taller Móvil · Mecánica a domicilio</title>
+<meta name="description" content="Mecánico a domicilio: diagnóstico, mantenimiento, frenos, suspensión y distribución donde está tu auto. Taller mecánico móvil para particulares, alta gama y flotas. Turnos por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -240,6 +297,21 @@ section.block{padding-block:clamp(72px,10vw,128px)}
 .chip{font-family:var(--f-mono);font-size:13px;letter-spacing:.06em;padding:10px 16px;border:1px solid var(--steel);color:var(--chalk);display:inline-flex;align-items:center;gap:10px}
 .chip::before{content:"";width:8px;height:8px;background:var(--red)}
 
+
+/* Preguntas frecuentes */
+.faq{border-top:1px solid var(--steel)}
+.qa{border-bottom:1px solid var(--steel)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0}
+.qa summary::-webkit-details-marker{display:none}
+.qa h3{font-size:clamp(20px,2.4vw,26px);font-weight:750;font-stretch:88%;text-transform:none}
+.qa .plus{width:34px;height:34px;border:1.5px solid var(--red);position:relative;flex:none;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s}
+.qa .plus::before,.qa .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:var(--red);transform:translate(-50%,-50%)}
+.qa .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.qa[open] .plus{transform:rotate(45deg);background:var(--red)}
+.qa[open] .plus::before,.qa[open] .plus::after{background:#fff}
+.qa summary:hover h3{color:var(--red)}
+.qa p{margin:0 0 26px;color:var(--chalk-dim);max-width:46em;animation:fadeUp .4s both}
+
 /* Contacto */
 .contact{background:var(--red);color:#fff;position:relative;overflow:hidden}
 .contact::before{content:"";position:absolute;right:-12%;top:50%;width:min(70vw,720px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;border:clamp(40px,7vw,90px) solid rgba(0,0,0,.12);animation:spin 30s linear infinite;border-top-color:rgba(0,0,0,.22)}
@@ -354,6 +426,7 @@ footer a.up:hover{color:var(--chalk)}
       <a href="#metodo">Cómo trabajo</a>
       <a href="#trabajos">Trabajos</a>
       <a href="#marcas">Marcas</a>
+      <a href="#preguntas">Preguntas</a>
       <a href="#contacto">Contacto</a>
     </nav>
     <a class="btn btn-red btn-sm wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener"><span>Pedí tu turno</span><svg><use href="#arrow"/></svg></a>
@@ -559,6 +632,26 @@ footer a.up:hover{color:var(--chalk)}
     <div class="wrap">
       <div class="fleet">
         <span class="chip">Particulares</span><span class="chip">Utilitarios</span><span class="chip">Flotas de empresa</span><span class="chip">Alta gama</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="preguntas">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Preguntas frecuentes</div>
+          <h2 style="margin-top:20px">Mecánico a domicilio, <span class="red">sin vueltas.</span></h2>
+        </div>
+        <p>Taller Móvil es un taller mecánico móvil: la mecánica a domicilio que necesitás, con la misma atención que en un taller, pero donde está tu auto.</p>
+      </div>
+      <div class="faq">
+        <details class="qa reveal" name="qa"><summary><h3>¿Qué es un mecánico a domicilio?</h3><span class="plus" aria-hidden="true"></span></summary><p>Es un mecánico que va hasta donde está tu vehículo, en tu casa, tu trabajo o donde quedó, para revisarlo y repararlo ahí. Te ahorrás llevar el auto al taller, esperar y volver a buscarlo.</p></details>
+        <details class="qa reveal" name="qa"><summary><h3>¿Qué trabajos de mecánica a domicilio hacés?</h3><span class="plus" aria-hidden="true"></span></summary><p>Diagnóstico de fallas mecánicas y electrónicas, mantenimiento, distribución, frenos, suspensión y reparaciones generales. Si un trabajo necesita otro tipo de equipamiento, te lo explico antes de avanzar.</p></details>
+        <details class="qa reveal" name="qa"><summary><h3>¿Cómo pido un mecánico a domicilio?</h3><span class="plus" aria-hidden="true"></span></summary><p>Escribime por WhatsApp al 11 4915-6110, contame qué le pasa al vehículo y dónde está. Coordinamos día y horario para la revisión.</p></details>
+        <details class="qa reveal" name="qa"><summary><h3>¿Trabajás con autos de alta gama?</h3><span class="plus" aria-hidden="true"></span></summary><p>Sí. Tengo experiencia con vehículos premium como BMW, Mercedes-Benz y Audi, además de marcas como Toyota, Ford, Volkswagen, Renault, Chevrolet, Peugeot, Honda y Citroën.</p></details>
+        <details class="qa reveal" name="qa"><summary><h3>¿Atendés utilitarios y flotas de empresa?</h3><span class="plus" aria-hidden="true"></span></summary><p>Sí. Atiendo utilitarios, vehículos comerciales y unidades de empresa. Al ir hasta donde está la unidad, pasa menos tiempo parada.</p></details>
+        <details class="qa reveal" name="qa"><summary><h3>¿Me explicás qué tiene el auto antes de arreglarlo?</h3><span class="plus" aria-hidden="true"></span></summary><p>Siempre. Primero reviso y te explico qué tiene, qué trabajo necesita y por qué. Recién ahí avanzamos.</p></details>
       </div>
     </div>
   </section>
