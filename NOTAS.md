@@ -15,7 +15,8 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Lleva Google Ads `AW-18397959685` con conversión en cada clic a wa.me. No sacarlo.
 - Publicado: https://taller-movil.christiangomez081976.workers.dev (Worker `taller-movil`, Root directory `taller-movil`).
 - Vista previa en Claude: https://claude.ai/artifact/5g5sBDmcKrBbMHvfp2BTWM
-- Pendiente para mejorar: zonas de atención, horarios, fotos de trabajos, opiniones.
+- Ficha de Google: https://share.google/uNMfP7MrU2tkia90Y (enlazada en contacto y en sameAs).
+- Pendiente (Christian lo pasa después): zonas de atención, horarios, fotos de trabajos, opiniones, redes.
 
 ### Azúcar & Amor (`azucar-y-amor/`)
 - Pastelería artesanal, Zona Oeste. Estilo: chocolate + crema + caramelo, lluvia de granas, carrito que arma el pedido para WhatsApp.
