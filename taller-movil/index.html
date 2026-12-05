@@ -26,6 +26,7 @@
   "image": "https://tallermovilchristian.com.ar/og.png",
   "telephone": "+54 9 11 4915-6110",
   "address": { "@type": "PostalAddress", "addressCountry": "AR" },
+  "sameAs": ["https://share.google/uNMfP7MrU2tkia90Y"],
   "brand": ["BMW", "Mercedes-Benz", "Audi", "Toyota", "Honda", "Ford", "Renault", "Chevrolet", "Volkswagen", "Peugeot", "Citroën"]
 }
 </script>
@@ -249,6 +250,12 @@ section.block{padding-block:clamp(72px,10vw,128px)}
 .copy:hover{border-color:var(--chalk)}
 .btn-wa{background:var(--wa);color:#08310f}
 .btn-wa:hover{transform:translateY(-2px)}
+.maps{display:flex;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--steel);text-decoration:none;color:var(--chalk)}
+.maps svg{width:26px;height:26px;flex:none;color:var(--red)}
+.maps b{display:block;font-family:var(--f-display);font-weight:750;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.maps small{color:var(--chalk-dim);font-size:13.5px}
+.maps .stars{color:#ffc53d;letter-spacing:2px;font-size:14px;margin-left:auto;transition:transform .3s}
+.maps:hover .stars{transform:scale(1.15)}
 
 footer{padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--steel)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
@@ -486,6 +493,11 @@ footer a.up:hover{color:var(--chalk)}
         <span class="lbl">WhatsApp</span>
         <div class="phone"><span id="phone">11 4915-6110</span><button class="copy" id="copy" type="button">Copiar</button></div>
         <a class="btn btn-wa wa-link" data-msg="Hola, quiero solicitar un turno con Taller Móvil." href="#" target="_blank" rel="noopener"><svg style="width:22px;height:22px"><use href="#wa"/></svg> Escribime ahora</a>
+        <a class="maps" href="https://share.google/uNMfP7MrU2tkia90Y" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+          <span><b>Taller Móvil en Google</b><small>Mirá las opiniones o dejá la tuya</small></span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+        </a>
       </div>
     </div>
   </section>
