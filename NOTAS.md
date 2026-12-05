@@ -13,7 +13,7 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Mecánica a domicilio. WhatsApp 11 4915-6110 (5491149156110).
 - Estilo: negro + rojo, tacómetro animado en el hero, servicios desplegables, marcas en marquesina.
 - Lleva Google Ads `AW-18397959685` con conversión en cada clic a wa.me. No sacarlo.
-- Publicado: https://taller-movil.christiangomez081976.workers.dev (Worker `taller-movil`, Root directory `taller-movil`).
+- Publicado: https://tallermovilchristian.com.ar (también taller-movil.christiangomez081976.workers.dev; Worker `taller-movil`, Root directory `taller-movil`).
 - Vista previa en Claude: https://claude.ai/artifact/5g5sBDmcKrBbMHvfp2BTWM
 - Ficha de Google: https://share.google/uNMfP7MrU2tkia90Y (enlazada en contacto y en sameAs).
 - Pendiente (Christian lo pasa después): zonas de atención, horarios, fotos de trabajos, opiniones, redes.
@@ -31,8 +31,9 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 ## Dominio tallermovilchristian.com.ar
 - Registrado en DonWeb (solo dominio, sin hosting). Vence 21/08/2027.
 - Antes apuntaba a la página de ChatGPT.
-- 04/12/2026: se agregó a Cloudflare (plan Free). Nameservers `kimora.ns.cloudflare.com` y `nolan.ns.cloudflare.com` cargados en DonWeb. Esperando que Cloudflare lo marque como Active.
-- Paso final cuando esté Active: en la zona, borrar los 2 registros A (172.66.3.26 y 162.159.143.30) y el CNAME `www` que apuntan a ChatGPT. Después, en el Worker `taller-movil` → Domains → agregar `tallermovilchristian.com.ar` y `www.tallermovilchristian.com.ar`. El TXT `_cf-custom-host...` de ChatGPT se puede borrar.
+- 04/12/2026: pasado a Cloudflare (nameservers kimora/nolan.ns.cloudflare.com en DonWeb). Registros viejos de ChatGPT borrados, dominio desconectado en ChatGPT Sites.
+- Conectado como Custom Domain al Worker `taller-movil`: `tallermovilchristian.com.ar` y `www.tallermovilchristian.com.ar`. Funcionando con la página nueva.
+- No tocar la "Zona DNS" de DonWeb: ya no se usa (manda Cloudflare).
 
 ## Cómo se publica
 - Cada cambio en `main` se publica solo en Cloudflare (ver README.md).
