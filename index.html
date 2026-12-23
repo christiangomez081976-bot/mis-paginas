@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://svhpfrcljgvkhillxcpg.supabase.co; connect-src 'self' https://svhpfrcljgvkhillxcpg.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi auto, Taller Móvil</title>
+<meta name="description" content="Mirá los trabajos hechos y por hacer de tu auto en Taller Móvil.">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#d9200f"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mi auto">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e10);--ink:light-dark(#0d0e10,#f2f0eb);--dim:light-dark(#5b5e66,#a3a6ad);--soft:light-dark(#f2f0eb,#191b20);--line:light-dark(#d9d6ce,#30343c);--red:#d9200f;--redt:light-dark(#c81d12,#ff6a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Arial Narrow",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:850;font-stretch:80%;line-height:1.05}h1{font-size:clamp(34px,8vw,52px)}h2{font-size:28px}h3{font-size:21px;font-weight:780;font-stretch:88%;line-height:1.2}
+button,.b{font:700 17px/1.2 Archivo,Arial,sans-serif;min-height:52px;padding:12px 22px;border:0;border-radius:5px;background:var(--ink);color:var(--bg);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.dim{color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#entrar{min-height:100%;background:var(--red);color:#fff;display:grid;place-items:center;padding:28px 18px}
+#entrar form{width:min(460px,100%);display:grid;gap:22px}
+.marca{display:flex;gap:10px;align-items:center;font-weight:800;font-size:19px}.marca svg{width:44px}
+.pat{display:block;border:4px solid #0d0e10;border-radius:14px;background:#fff;color:#0d0e10;overflow:hidden;text-align:center;box-shadow:0 14px 0 -4px #9c1307}
+.pat::before{content:"REPÚBLICA ARGENTINA";display:block;background:#1f3f8f;color:#fff;font-size:14px;font-weight:700;letter-spacing:.06em;line-height:28px}
+.pat input,.pat b{display:block;width:100%;border:0;background:none;color:inherit;text-align:center;font:850 clamp(46px,15vw,76px)/1.2 Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:72%;letter-spacing:.03em;padding:6px 4px;text-transform:uppercase}.pat input::placeholder{color:#c9c6be}.pat input:focus{outline:0}.pat:focus-within{border-color:#fff}
+.lb{font-weight:700;display:grid;gap:8px}#u4{font:750 28px/1 Archivo,Arial,sans-serif;letter-spacing:.35em;text-align:center;min-height:60px;border:0;border-radius:5px;background:#fff;color:#0d0e10;width:100%}
+#entrar button{background:#0d0e10;color:#fff;min-height:60px;font-size:19px}#err{font-weight:700}#entrar .demo{font-size:15px}
+</style>
+<style>
+.firma{display:grid;line-height:1.1}.firma small{font-weight:600;font-size:13px;opacity:.85;margin-top:2px}
+@keyframes sube{from{opacity:0;transform:translateY(22px)}}@keyframes traza{from{transform:scaleX(0)}}@keyframes linea{from{transform:translateY(105%)}}
+button,.b{transition:background-color .2s,border-color .2s,color .2s,transform .25s cubic-bezier(.2,.8,.2,1)}button:active,.b:active{transform:scale(.96)}
+input,textarea,select{transition:border-color .2s,box-shadow .2s}
+dialog{opacity:0;translate:0 28px;transition:opacity .25s,translate .4s cubic-bezier(.2,.8,.2,1),overlay .4s allow-discrete,display .4s allow-discrete}dialog[open]{opacity:1;translate:0 0}
+dialog::backdrop{opacity:0;transition:opacity .3s,overlay .4s allow-discrete,display .4s allow-discrete}dialog[open]::backdrop{opacity:1}
+@starting-style{dialog[open]{opacity:0;translate:0 28px}dialog[open]::backdrop{opacity:0}}
+::view-transition-group(*){animation-duration:.5s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}::view-transition-old(root){animation-duration:.18s}::view-transition-new(root){animation-duration:.35s}
+</style>
+<script>const QUIETO=matchMedia("(prefers-reduced-motion:reduce)");
+const CAMBIA=f=>{if(QUIETO.matches||!document.startViewTransition||document.hidden){f();return Promise.resolve()}const t=document.startViewTransition(f);t.ready.catch(()=>{});return t.finished.catch(()=>{})};</script>
+<script>
+const PROLIJO=(()=>{const pat=s=>String(s??"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,7).replace(/(\d+)/g," $1 ").trim();
+const cap=s=>{s=String(s??"").trim().replace(/\s+/g," ");if(!/\p{Ll}/u.test(s)&&/\p{L}{3}/u.test(s))s=s.toLowerCase();return may(s)};
+const may=s=>s.replace(/(^|[\s'\-(])(\p{Ll})/gu,(m,a,l)=>a+l.toUpperCase());
+const auto=s=>String(s??"").trim().replace(/\s+/g," ").split(" ").map(x=>/^i\d/.test(x)?x:may(x)).join(" ");
+const patente=i=>{const f=()=>{const v=i.value,n=pat(v);if(n===v)return;const k=v.slice(0,i.selectionStart??v.length).replace(/[^a-z0-9]/gi,"").length;i.value=n;let p=0,q=0;while(p<n.length&&q<k)if(n[p++]!==" ")q++;try{i.setSelectionRange(p,p)}catch{}};i.addEventListener("input",f);i.addEventListener("change",f)};
+const nombre=(i,g)=>{i.addEventListener("input",e=>{if(e.isComposing||i.selectionStart!==i.value.length)return;const n=g===auto?i.value.split(" ").map(x=>/^i\d?$|^i\d/.test(x)?x:may(x)).join(" "):may(i.value);if(n!==i.value)i.value=n});i.addEventListener("change",()=>i.value=g(i.value))};
+return{pat,cap,auto,patente,nombre}})();
+const INSTALAR=(()=>{let ev;const puesta=matchMedia("(display-mode: standalone)").matches||navigator.standalone,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.userAgent)),bs=()=>document.querySelectorAll("[data-instalar]");
+const pinta=()=>bs().forEach(b=>b.hidden=!!puesta);addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e});addEventListener("appinstalled",()=>{ev=null;bs().forEach(b=>b.hidden=true)});
+document.addEventListener("click",async e=>{if(e.target.closest("[data-cerrar-inst]"))return document.getElementById("dInst").close();if(!e.target.closest("[data-instalar]"))return;if(ev){const x=ev;ev=null;await x.prompt();return}
+document.getElementById("tInst").innerHTML=(ios?(/CriOS/.test(navigator.userAgent)?["Tocá Compartir (el cuadrado con la flecha para arriba), al lado de la dirección de la página.","Deslizá para abajo y elegí “Agregar a inicio”.","Tocá “Agregar”. Si no te aparece, actualizá el iPhone o abrí el link en Safari."]:["Tocá Compartir (el cuadrado con la flecha para arriba). Si no lo ves, tocá primero los tres puntitos.","Deslizá para abajo y elegí “Agregar a inicio”.","Tocá “Agregar”. Funciona desde Safari o desde Chrome."]):/Android/.test(navigator.userAgent)?["Abrí esta página en Chrome.","Tocá los tres puntitos de arriba a la derecha.","Elegí “Instalar app” o “Agregar a la pantalla principal”."]:["Abrí esta página en Chrome o Edge.","Tocá el ícono de instalar, a la derecha de la dirección.","Para tenerla en el celular, abrí el mismo link desde ahí."]).map(x=>"<li>"+x+"</li>").join("");document.getElementById("dInst").showModal()});
+document.addEventListener("DOMContentLoaded",pinta);return{pinta}})();
+</script>
+<dialog id="dInst" style="border:0;border-radius:8px;padding:24px;width:min(420px,calc(100vw - 32px));background:var(--bg);color:var(--ink)"><h2 style="font-size:26px">Instalar la app</h2><ol id="tInst" style="padding-left:22px;margin:16px 0 20px;display:grid;gap:10px"></ol><button type="button" data-cerrar-inst style="background:var(--ink);color:var(--bg);width:100%">Entendido</button></dialog>
+<style>
+#entrar{position:relative;overflow:hidden}#entrar form{position:relative}#tac{position:absolute;left:50%;bottom:-22%;width:max(118vh,150vw);max-width:1500px;translate:-50% 0;pointer-events:none}#aguja{transform-origin:200px 200px;transform:rotate(-120deg);transition:transform .9s cubic-bezier(.3,1.35,.5,1)}
+#entrar h1{overflow:hidden;padding-bottom:.08em}#entrar h1 span{display:block;animation:linea .8s .05s cubic-bezier(.2,.8,.2,1) backwards}#entrar form>:not(h1){animation:sube .65s cubic-bezier(.2,.8,.2,1) backwards}#entrar form>:nth-child(3){animation-delay:.12s}#entrar form>:nth-child(4){animation-delay:.2s}#entrar form>:nth-child(n+5){animation-delay:.28s}
+.pat{view-transition-name:patente;transition:border-color .25s,translate .25s}.marca{view-transition-name:marca}#entrar .pat:focus-within{translate:0 -2px}#entrar form.mal{animation:no .4s}@keyframes no{25%{transform:translateX(-9px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
+#ver{position:relative;overflow:hidden}#ver.va::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:40%;background:#ff4a3c;animation:va .9s ease-in-out infinite alternate}@keyframes va{to{left:60%}}
+.llega .h{animation:sube .55s calc(var(--i)*70ms + .2s) cubic-bezier(.2,.8,.2,1) backwards}.llega .auto h1,.llega .auto p,.llega .pie{animation:sube .55s .15s cubic-bezier(.2,.8,.2,1) backwards}.sec>h2{border:0!important;position:relative}.sec>h2::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--ink);transform-origin:left}.llega .sec>h2::after{animation:traza .8s .15s cubic-bezier(.2,.8,.2,1) backwards}
+</style><section id="entrar"><svg id="tac" viewBox="0 0 400 400" aria-hidden="true"></svg><form id="f" novalidate><div class="marca"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M8 2h30l-6 30H2z" fill="#0d0e10"/><text x="20" y="22" text-anchor="middle" fill="#fff" font-family="Archivo,Arial" font-weight="900" font-style="italic" font-size="13">TM</text></svg><span class="firma">Taller Móvil<small>Christian</small></span></div>
+<h1><span>El informe de tu auto</span></h1>
+<label class="lb">Tu patente<span class="pat"><input id="p" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB 123 CD"></span></label>
+<label class="lb">Últimos 4 números de tu teléfono<input id="u4" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+<div id="err" role="alert"></div><button id="ver">Ver mi informe</button>
+<button type="button" data-instalar style="background:none;border:2px solid #fff;min-height:52px">Instalar la app</button></form></section>
+<style>
+#inf header{background:var(--red);color:#fff;padding:20px 18px 34px}.w{max-width:820px;margin:auto}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.top button{background:#0d0e10;color:#fff;min-height:44px;font-size:15px;padding:8px 16px}
+.auto{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:26px;align-items:center}.auto .pat b{font-size:50px;white-space:nowrap}.auto p{font-size:19px;margin-top:6px}@media(max-width:620px){.auto{grid-template-columns:minmax(0,1fr)}}
+#inf main{padding:34px 18px 60px}.sec{margin-bottom:44px}.sec>h2{padding-bottom:12px;border-bottom:3px solid var(--ink)}
+.h{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 22px;padding:20px 0;border-bottom:1px solid var(--line)}.h time{font-weight:800;font-stretch:85%;font-size:19px;line-height:1.25}.h time small{display:block;font-weight:500;font-stretch:100%;font-size:15px;color:var(--dim)}.h p{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:5px}@media(max-width:520px){.h{grid-template-columns:minmax(0,1fr)}.h time small{display:inline;margin-left:8px}}
+.ya{background:var(--soft);margin-top:14px;padding:20px;border:0}.ya time,.ya time small{color:var(--redt)}
+.pie{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:space-between;background:var(--soft);padding:24px}.wa{background:#1c7a42;color:#fff}
+</style>
+<section id="inf" hidden></section>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),al=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),D=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d,12)},mas=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const fe=s=>D(s).toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'}),n=s=>Math.round((D(s)-D(iso(new Date())))/864e5),lap=x=>x<45?x+(x===1?' día':' días'):x<350?Math.round(x/30.4)+' meses':x<545?'1 año':Math.round(x/365)+' años',cu=s=>{const x=n(s);return x===0?'hoy':x>0?'en '+lap(x):'hace '+lap(-x)};
+const pt=p=>al(p).replace(/(\d+)/,' $1 ').trim();
+const limpio=x=>{if(x.que&&(x.que.length>70||x.que.includes("\n"))&&!x.det)return{...x,det:x.que,que:"Trabajo"};return x};
+const pedir=async(p,u)=>{const q=await fetch("https://svhpfrcljgvkhillxcpg.supabase.co/rest/v1/rpc/informe",{method:"POST",headers:{apikey:"sb_publishable_W9NzQcvodGB9R4lgBYQh0w_3oODii54","Content-Type":"application/json"},body:JSON.stringify({p_patente:p,p_ult4:u})});if(!q.ok)throw 0;const a=await q.json();if(!a.error){a.hacer=a.hacer.map(limpio);a.hechos=a.hechos.map(limpio)}return a};
+const CL="tm-mi-auto",guarda=x=>{try{x?localStorage.setItem(CL,JSON.stringify(x)):localStorage.removeItem(CL)}catch{}},leeG=()=>{try{return JSON.parse(localStorage.getItem(CL))}catch{return null}};
+const marca=$('entrar').querySelector('.marca').outerHTML;
+const ver=a=>{const h=a.hacer,d=[...a.hechos].sort((x,y)=>y.fecha.localeCompare(x.fecha)),f=(x,c='')=>`<article class="h ${c}">${x.fecha?`<time datetime="${e(x.fecha)}">${fe(x.fecha)}<small>${cu(x.fecha)}${x.hora?", "+e(x.hora):""}</small></time>`:`<time>A los ${Number(x.km).toLocaleString("es-AR")} km</time>`}<div><h3>${e(x.que)}</h3>${x.det?`<p>${e(x.det)}</p>`:''}${x.rep?`<p><b>Repuestos:</b> ${e(x.rep)}</p>`:''}${x.gar?`<p><b>Garantía:</b> ${e(x.gar)}</p>`:''}${x.km&&x.fecha?`<p class="dim">${Number(x.km).toLocaleString('es-AR')} km</p>`:''}</div></article>`;
+const msg='Hola, quiero coordinar un turno para mi '+(a.modelo||'auto')+' ('+pt(a.patente)+').'+(h[0]?' Me toca: '+h[0].que+'.':'');
+$('inf').innerHTML=`<header><div class="w"><div class="top">${marca}<div style="display:flex;gap:8px"><button data-instalar>Instalar</button><button id="salir">Salir</button></div></div><div class="auto"><span class="pat"><b>${e(pt(a.patente))}</b></span><div><h1>Hola${a.nombre?', '+e(PROLIJO.cap(a.nombre)):''}</h1><p>${e([a.modelo,a.anio].filter(Boolean).join(' · '))}</p></div></div></div></header><main class="w"><section class="sec"><h2>Trabajos por realizar</h2>${h.map(x=>f(x,x.fecha&&n(x.fecha)<=30?'ya':'')).join('')||'<p style="padding:20px 0">No hay trabajos pendientes anotados.</p>'}</section><section class="sec"><h2>Trabajos realizados</h2>${d.map(x=>f(x)).join('')||'<p style="padding:20px 0">Todavía no hay trabajos anotados.</p>'}</section><div class="pie"><div><h3>¿Coordinamos?</h3><p>WhatsApp 11 4915-6110</p></div><a class="b wa" target="_blank" rel="noopener" href="https://wa.me/5491149156110?text=${encodeURIComponent(msg)}">Pedir turno</a></div></main>`;
+$('entrar').hidden=true;$('inf').hidden=false;INSTALAR.pinta();$('inf').classList.add('llega');$('inf').querySelectorAll('.h').forEach((x,i)=>x.style.setProperty('--i',Math.min(i,8)));setTimeout(()=>$('inf').classList.remove('llega'),1600);scrollTo(0,0);$('salir').onclick=()=>{guarda();CAMBIA(()=>{$('inf').hidden=true;$('inf').innerHTML='';$('entrar').hidden=false;$('u4').value='';rpm()})}};
+$('f').addEventListener('submit',async v=>{v.preventDefault();const p=al($('p').value),u=$('u4').value.replace(/\D/g,'');$('err').textContent='';if(p.length<6)return $('err').textContent='Escribí la patente completa.';if(u.length!==4)return $('err').textContent='Faltan los últimos 4 números de tu teléfono.';const b=$('ver');b.disabled=true;b.classList.add('va');b.textContent='Buscando…';try{const a=await pedir(p,u);if(a.error)$('err').textContent=a.error==='espera'?'Hubo varios intentos con esa patente. Esperá un rato y probá de nuevo, o escribinos por WhatsApp al 11 4915-6110.':'No encontramos un auto con esos datos. Revisalos o escribinos por WhatsApp al 11 4915-6110.';else{guarda({p,u});CAMBIA(()=>ver(a))}}catch{$('err').textContent='No hay conexión. Probá de nuevo.'}b.disabled=false;b.classList.remove('va');b.textContent='Ver mi informe';if($('err').textContent){$('f').classList.remove('mal');void $('f').offsetWidth;$('f').classList.add('mal')}});
+const g=leeG();if(g?.p){$('p').value=pt(g.p);$('u4').value=g.u;$('f').requestSubmit()}
+PROLIJO.patente($('p'));
+// tacómetro: sube a medida que se completan los datos
+const pun=(a,r)=>{a=(a-90)*Math.PI/180;return (200+r*Math.cos(a)).toFixed(1)+' '+(200+r*Math.sin(a)).toFixed(1)};let tk='';for(let i=0;i<=40;i++){const a=-120+i*6,m=i%5===0;tk+='<path d="M'+pun(a,186)+'L'+pun(a,m?160:173)+'" stroke="'+(i>32?'#0d0e10':'#b5180a')+'" stroke-width="'+(m?4:2)+'"/>'}
+$('tac').innerHTML='<circle cx="200" cy="200" r="197" fill="none" stroke="#c41b0c" stroke-width="3"/>'+tk+'<path d="M'+pun(76,192)+'A192 192 0 0 1 '+pun(120,192)+'" fill="none" stroke="#0d0e10" stroke-width="5"/><g id="aguja"><path d="M196 205L200 34L204 205Z" fill="#9c1307"/></g><circle cx="200" cy="200" r="17" fill="#9c1307"/>';
+const giro=x=>$('aguja').style.transform='rotate('+(-120+240*x)+'deg)',rpm=()=>giro(.06+.88*Math.min(1,(al($('p').value).length+$('u4').value.length)/11));$('f').addEventListener('input',rpm);setTimeout(()=>giro(1),350);setTimeout(rpm,1250);
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}</script></body></html>
