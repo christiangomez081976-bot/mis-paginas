@@ -19,6 +19,7 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Horarios (de la ficha de Google): lunes a sábado 8 a 20 h, domingo cerrado. En la tarjeta de contacto, con aviso "Abierto/Cerrado ahora" según la hora de Argentina, y en el JSON-LD.
 - Galería "Trabajos" (entre Cómo trabajo y Marcas): 9 fotos de la ficha de Google en `taller-movil/fotos/` (achicadas a 1200 px), con visor al tocar.
 - Zonas (23/12/2026): CABA y toda la provincia; sobre todo zona oeste (Moreno, Merlo, Morón) y zona norte (Vicente López, Munro, San Isidro, San Fernando, Tigre, Nordelta, Pilar). En título, descripción, hero, preguntas, contacto y JSON-LD.
+- Christian pidió: en toda lista de zonas o servicios, cerrar con "y más" o "consultá por tu zona", para que nadie crea que no llega.
 - Botón Llamar (tel:) en la tarjeta de contacto.
 - Pendiente (Christian lo pasa después): opiniones, redes.
 
