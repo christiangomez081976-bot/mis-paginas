@@ -18,7 +18,9 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Ficha de Google: https://share.google/uNMfP7MrU2tkia90Y (enlazada en contacto y en sameAs).
 - Horarios (de la ficha de Google): lunes a sábado 8 a 20 h, domingo cerrado. En la tarjeta de contacto, con aviso "Abierto/Cerrado ahora" según la hora de Argentina, y en el JSON-LD.
 - Galería "Trabajos" (entre Cómo trabajo y Marcas): 9 fotos de la ficha de Google en `taller-movil/fotos/` (achicadas a 1200 px), con visor al tocar.
-- Pendiente (Christian lo pasa después): zonas de atención, opiniones, redes.
+- Zonas (23/12/2026): CABA y toda la provincia; sobre todo zona oeste (Moreno, Merlo, Morón) y zona norte (Vicente López, Munro, San Isidro, San Fernando, Tigre, Nordelta, Pilar). En título, descripción, hero, preguntas, contacto y JSON-LD.
+- Botón Llamar (tel:) en la tarjeta de contacto.
+- Pendiente (Christian lo pasa después): opiniones, redes.
 
 ### Azúcar & Amor (`azucar-y-amor/`)
 - Pastelería artesanal, Zona Oeste. Estilo: chocolate + crema + caramelo, lluvia de granas, carrito que arma el pedido para WhatsApp.
