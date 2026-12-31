@@ -123,6 +123,7 @@
     }).join("");
     vista();
   }
+  function n1(n) { return n === 1 ? " piso" : " pisos"; }
   function vista() {
     var v = $("#vista");
     if (tipo !== "torta") { v.innerHTML = '<div class="trio">' + [["#f3a9b8", tipo === "cupcakes" ? "#e2b26a" : "#fff"], ["#a9c9c0", tipo === "cupcakes" ? "#c98a52" : "#fff"], ["#f6d58a", tipo === "cupcakes" ? "#7a4630" : "#fff"]].map(function (c) { return dibujo(tipo === "cupcakes" ? "cupcake" : "glasa", c); }).join("") + "</div>"; return; }
@@ -131,7 +132,7 @@
       var w = p.cm * 11.4, x = 160 - w / 2, c = SAB[p.s][1]; y -= h;
       s += '<g class="tier" style="animation-delay:' + i * .06 + 's"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="6" fill="' + c + '"/><rect x="' + x + '" y="' + (y + h * .42) + '" width="' + w + '" height="6" fill="#fff8ee"/><rect x="' + x + '" y="' + (y + h * .74) + '" width="' + w + '" height="6" fill="#fff8ee"/><path d="M' + x + " " + (y + 12) + "v-6a6 6 0 0 1 6-6h" + (w - 12) + "a6 6 0 0 1 6 6v6" + Array(8).fill("q" + -w / 32 + " 11 " + -w / 16 + " 0t" + -w / 16 + " 0").join("") + 'z" fill="#fff8ee"/><text x="160" y="' + (y + h * .68) + '" text-anchor="middle" class="cm">' + p.cm + " cm</text></g>";
     });
-    v.innerHTML = '<svg viewBox="0 20 320 322" role="img" aria-label="Torta de ' + pisos.length + ' pisos">' + s + '<g transform="translate(160 ' + y + ')"><circle cx="-14" cy="-6" r="9" fill="#c22b4c"/><circle cx="14" cy="-6" r="9" fill="#c22b4c"/><circle cx="0" cy="-10" r="11" fill="#d8344a"/><circle cx="-27" cy="-3" r="5" fill="#3f4a7a"/><circle cx="27" cy="-3" r="5" fill="#3f4a7a"/></g></svg>';
+    v.innerHTML = '<svg viewBox="0 20 320 322" role="img" aria-label="Torta de ' + pisos.length + (n1(pisos.length)) + '">' + s + '<g transform="translate(160 ' + y + ')"><circle cx="-14" cy="-6" r="9" fill="#c22b4c"/><circle cx="14" cy="-6" r="9" fill="#c22b4c"/><circle cx="0" cy="-10" r="11" fill="#d8344a"/><circle cx="-27" cy="-3" r="5" fill="#3f4a7a"/><circle cx="27" cy="-3" r="5" fill="#3f4a7a"/></g></svg>';
   }
   function elegirTipo(t) {
     tipo = t; $$("#tipos button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.t === t); });
