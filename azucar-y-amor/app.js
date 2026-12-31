@@ -18,7 +18,7 @@
     return '<div class="cat" data-cat="' + c.id + '"><div class="cat-head"><h3>' + c.name + "</h3>" + (c.items.length > 1 ? "<small>" + c.items.length + " opciones</small>" : "") + "</div>" +
       (c.desc ? '<p class="cat-desc">' + c.desc + "</p>" : "") + '<div class="grid">' + c.items.map(function (it, i) {
         var k = c.id + "-" + i; prod[k] = { n: it.n + (it.sufijo || ""), cat: c.name, precio: it.precio };
-        return '<article class="item' + (it.custom ? " wide" : "") + '"><div class="pic" style="background:' + c.bg + '">' + (it.tag ? '<span class="tag">' + it.tag + "</span>" : "") + dibujo(c.icon, it.c) + '</div><div class="body"><h4>' + it.n + "</h4>" + (it.d && it.d !== it.tag + "." ? "<p>" + it.d + "</p>" : "") +
+        return '<article class="item' + (it.custom ? " wide" : "") + '"><div class="pic" style="background:' + c.bg + '">' + (it.tag ? '<span class="tag">' + it.tag + "</span>" : "") + dibujo(it.icon || c.icon, it.c) + '</div><div class="body"><h4>' + it.n + "</h4>" + (it.d && it.d !== it.tag + "." ? "<p>" + it.d + "</p>" : "") +
           '<div class="row"><span class="price">' + (it.custom ? "Precio según tu pedido" : it.precio ? pesos(it.precio) : "Precio a confirmar") + "</span>" +
           (it.custom ? '<button class="add" type="button" data-custom="' + it.custom + '">Personalizar →</button>' : '<span class="ctrl" data-key="' + k + '"></span>') + "</div></div></article>";
       }).join("") + "</div></div>";

@@ -1,12 +1,12 @@
 /* ====== LO QUE SE CAMBIA SEGUIDO: contacto, envíos y menú ====== */
 var TIENDA = { wa: "5491128699007", tel: "11 2869-9007", mail: "mia.ayeagostino@gmail.com" };
 
-/* Envíos: valores estimados al 30/12/2026, saliendo de Zona Oeste. */
+/* Envíos: valores estimados al 31/12/2026, saliendo de Zona Oeste. */
 var ZONAS = [
-  { id: "oeste", nombre: "Zona Oeste", precio: 6500, lugares: ["Hurlingham", "Ituzaingó", "José C. Paz", "La Matanza", "Merlo", "Moreno", "Morón", "San Miguel", "Tres de Febrero"] },
-  { id: "caba", nombre: "CABA", precio: 7500, lugares: ["CABA"] },
-  { id: "cerca", nombre: "Norte y Sur, primer cordón", precio: 8500, lugares: ["Avellaneda", "Lanús", "Lomas de Zamora", "Malvinas Argentinas", "San Isidro", "San Martín", "Vicente López"] },
-  { id: "lejos", nombre: "Resto del Gran Buenos Aires", precio: 10500, lugares: ["Almirante Brown", "Berazategui", "Escobar", "Esteban Echeverría", "Ezeiza", "Florencio Varela", "General Rodríguez", "Marcos Paz", "Pilar", "Presidente Perón", "Quilmes", "San Fernando", "San Vicente", "Tigre"] }
+  { id: "oeste", nombre: "Zona Oeste", precio: 9000, lugares: ["Hurlingham", "Ituzaingó", "José C. Paz", "La Matanza", "Merlo", "Moreno", "Morón", "San Miguel", "Tres de Febrero"] },
+  { id: "caba", nombre: "CABA", precio: 12000, lugares: ["CABA"] },
+  { id: "cerca", nombre: "Norte y Sur, primer cordón", precio: 14000, lugares: ["Avellaneda", "Lanús", "Lomas de Zamora", "Malvinas Argentinas", "San Isidro", "San Martín", "Vicente López"] },
+  { id: "lejos", nombre: "Resto del Gran Buenos Aires", precio: 18000, lugares: ["Almirante Brown", "Berazategui", "Escobar", "Esteban Echeverría", "Ezeiza", "Florencio Varela", "General Rodríguez", "Marcos Paz", "Pilar", "Presidente Perón", "Quilmes", "San Fernando", "San Vicente", "Tigre"] }
 ];
 
 /* Cada producto: n = nombre, c = colores del dibujo [principal, detalle], tag = etiqueta, precio = número (si no está, dice "Precio a confirmar") */
@@ -29,12 +29,14 @@ var MENU = [
     { n: "Torta Matilda", c: ["#4a281c", "#7a4630"] },
     { n: "Torta Franui", c: ["#7c3a35", "#c22b4c"] },
     { n: "Carrot cake", c: ["#d58a4a", "#fffaf0"] }] },
-  { id: "tartas", name: "Tartas", icon: "tarta", bg: "#f6e3c4", items: [
+  { id: "tartas", name: "Tartas y brownie", icon: "tarta", bg: "#f6e3c4", items: [
     { n: "Pastafrola", c: ["#a8323a", "#e2b26a"] },
     { n: "Tarta Cabsha", c: ["#b87436", "#4a281c"] },
     { n: "Crumble de manzana", c: ["#e0b36a", "#c98a45"] },
     { n: "Key lime pie", c: ["#d5e08f", "#fffef2"] },
-    { n: "Tarta Marquise", c: ["#4a281c", "#fff6ea"] }] },
+    { n: "Tarta Marquise", c: ["#4a281c", "#fff6ea"] },
+    { n: "Lemon pie", c: ["#f3d45c", "#fffaf0"] },
+    { n: "Brownie", icon: "brownie", c: ["#5c3423", "#e9c9a0"] }] },
   { id: "cheesecakes", name: "Cheesecakes", icon: "cheese", bg: "#f7dfd9", items: [
     { n: "Cheesecake de frutos rojos", c: ["#b3203f", "#fff3dc"] },
     { n: "Cheesecake de maracuyá", c: ["#f0b429", "#fff3dc"] }] },

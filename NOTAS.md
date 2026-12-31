@@ -32,7 +32,7 @@ Estado y decisiones, para retomar en cualquier conversación sin repetir nada.
 - Pedidos, cuentas y sesiones en D1 `azucar-y-amor` (esquema en `azucar-api/esquema.sql`); fotos en KV `azucar-y-amor-fotos`. No manda mails sola: el cliente envía el mensaje ya escrito.
 - Panel: `/panel` (pedidos, clientes y mails). La dueña elige la contraseña con un link de activación de un solo uso. No guardar códigos en este repo, es público.
 - Foto de portada: Unsplash (Summer Time, licencia libre), enlazada; si falla se ve `hero.jpg`.
-- Envíos: estimados con precios de mercado al 30/12/2026, a confirmar por la dueña.
+- Envíos: estimados. El 31/12/2026 Christian pidió subirlos: Oeste 9.000, CABA 12.000, cerca 14.000, resto 18.000.
 - No venden alfajores.
 - FALTA: precios, fotos propias, confirmar envíos, confirmar si van Doble chocolate / Red velvet / Pistacho y los boxes (venían del menú de ejemplo), dominio propio.
 
