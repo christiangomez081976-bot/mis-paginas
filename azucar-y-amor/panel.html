@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Panel | Azúcar &amp; Amor</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f7ecdc;color:#2a1c17;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:#1f1512;color:#f7ecdc;padding:16px}main,header div{max-width:860px;margin:auto}main{padding:16px 16px 60px}h1{font:600 24px Georgia,serif;margin:0}
+.c{background:#fdf6ec;border:1px solid #e6d6c1;border-radius:18px;padding:16px;margin:12px 0}.f{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+button,select,input,.b{font:inherit;min-height:44px;border-radius:12px;border:1px solid #d9c5ab;padding:8px 14px;background:#fff;color:inherit;text-decoration:none;display:inline-flex;align-items:center}button,.b{font-weight:700;cursor:pointer}.p,[aria-pressed=true]{background:#8f4a29;color:#fff;border-color:#8f4a29}
+input{width:100%;margin:6px 0 12px}ul{margin:10px 0;padding-left:20px}small{color:#7a6258}img{width:96px;height:96px;object-fit:cover;border-radius:12px;margin:6px 6px 0 0}.err{color:#b3202f;font-weight:700}p{overflow-wrap:anywhere}li{overflow-wrap:anywhere}#entrar{max-width:400px;margin:40px auto}
+</style></head><body><header><div><h1>Azúcar &amp; Amor · Panel</h1></div></header><main>
+<form class="c" id="entrar" hidden><h2 id="t"></h2><p id="ex"></p><label for="k">Contraseña</label><input id="k" type="password" required minlength="8" maxlength="100"><p class="err" id="er" role="alert"></p><button class="p">Entrar</button></form>
+<div id="todo" hidden><div class="f" style="justify-content:flex-start"><button data-v="ped">Pedidos</button><button data-v="cli">Clientes</button><button id="act">Actualizar</button></div><p class="err" id="er2" role="alert"></p><div id="ped"></div><div id="cli" hidden></div></div>
+</main><script src="clave.js"></script><script>
+var $=function(i){return document.getElementById(i)},cod="",activar=false;
+if(location.hash.indexOf("#activar=")===0){cod=location.hash.slice(9);history.replaceState(null,"","/panel")}
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function a(t,h){var e=el("a",t,"b");e.href=h;e.target="_blank";e.rel="noopener";return e}
+function tel(t){t=(t||"").replace(/\D/g,"").replace(/^0/,"");if(t.length<10)return"";return t.indexOf("54")===0?t:"549"+t}
+function dia(d){return new Date(d.replace(" ","T")+"Z").toLocaleString("es-AR",{dateStyle:"short",timeStyle:"short"})}
+async function cargar(){
+  try{var d=await api("panel")}catch(e){if(e.st===401){activar=false;return login()}$("todo").hidden=false;$("er2").textContent=e.message;return}
+  if(d.activar){activar=true;return login()}
+  $("entrar").hidden=true;$("todo").hidden=false;$("er2").textContent="";
+  var P=$("ped");P.textContent="";if(!d.pedidos.length)P.append(el("p","Todavía no hay pedidos."));
+  d.pedidos.forEach(function(p){
+    var c=el("div",null,"c"),h=el("div",null,"f"),s=el("select");h.append(el("b","#"+p.id+" · "+p.nombre));["nuevo","visto","confirmado","entregado","cancelado"].forEach(function(x){var o=el("option",x);o.value=x;s.append(o)});s.value=p.estado;s.setAttribute("aria-label","Estado");
+    s.onchange=async function(){try{await api("panel/estado",{id:p.id,estado:s.value});$("er2").textContent=""}catch(e){$("er2").textContent=e.message}};h.append(s);c.append(h);c.append(el("small",dia(p.creado)));
+    var u=el("ul");JSON.parse(p.items).forEach(function(i){var l=el("li",i.q+" × "+i.n);i.det.forEach(function(x){l.append(document.createElement("br"),el("small",x))});if(i.fotos.length){var q=el("div");i.fotos.forEach(function(f){var k=el("a"),m=el("img");k.href=m.src="/foto/"+f;k.target="_blank";m.alt="Referencia";m.loading="lazy";k.append(m);q.append(k)});l.append(q)}u.append(l)});c.append(u);
+    c.append(el("p",p.entrega+(p.notas?" · "+p.notas:"")));c.append(el("p","Mail: "+p.email+(p.tel?" · Tel: "+p.tel:"")+" · Responder por "+(p.respuesta==="mail"?"mail":"WhatsApp")));
+    var g=el("div",null,"f");g.style.justifyContent="flex-start";var m="¡Hola "+p.nombre+"! Te escribo de Azúcar & Amor por tu pedido #"+p.id+". ";if(tel(p.tel))g.append(a("WhatsApp","https://wa.me/"+tel(p.tel)+"?text="+encodeURIComponent(m)));g.append(a("Mail","mailto:"+encodeURIComponent(p.email)+"?subject="+encodeURIComponent("Tu pedido #"+p.id+" - Azúcar & Amor")+"&body="+encodeURIComponent(m)));c.append(g);P.append(c)});
+  var C=$("cli");C.textContent="";if(!d.clientes.length)C.append(el("p","Todavía no hay cuentas."));else{var b=el("button","Copiar todos los mails");b.onclick=async function(){await navigator.clipboard.writeText(d.clientes.map(function(x){return x.email}).join(", "));b.textContent="Copiados ✓"};b.style.marginTop="12px";C.append(b)}
+  d.clientes.forEach(function(x){var c=el("div",null,"c");c.append(el("b",x.nombre),el("p",x.email+(x.tel?" · "+x.tel:"")),el("small","Desde "+dia(x.creado)+" · "+x.pedidos+" pedidos"));var b=el("button","Link para cambiar la contraseña"),o=el("p");b.onclick=async function(){try{var r=await api("panel/clave",{id:x.id});o.textContent="Mandáselo solo a "+x.email+". Sirve una vez, por 48 horas: "+location.origin+"/#clave="+r.token}catch(e){o.textContent=e.message}};var g=el("div");g.style.marginTop="10px";g.append(b);c.append(g,o);C.append(c)});
+}
+function login(){$("todo").hidden=true;$("entrar").hidden=false;$("t").textContent=activar?"Elegí tu contraseña":"Entrar";$("ex").textContent=activar?(cod?"La vas a usar para ver los pedidos y los clientes. Mínimo 8 letras o números.":"Para activar el panel, abrí el link de activación completo."):"";$("k").autocomplete=activar?"new-password":"current-password"}
+$("entrar").onsubmit=async function(e){e.preventDefault();$("er").textContent="";try{var pre=await estirar("panel",$("k").value);await api(activar?"panel/activar":"panel/entrar",{pre:pre,codigo:cod});$("k").value="";cargar()}catch(x){$("er").textContent=x.message}};
+function ver(v){["ped","cli"].forEach(function(x){$(x).hidden=x!==v});document.querySelectorAll("[data-v]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===v)})}
+document.querySelectorAll("[data-v]").forEach(function(b){b.onclick=function(){ver(b.dataset.v)}});$("act").onclick=cargar;ver("ped");cargar();
+</script></body></html>

@@ -1,6 +1,10 @@
-// Worker "mis-paginas": publica Azúcar & Amor
+// Worker "mis-paginas": publica Azúcar & Amor (página en azucar-y-amor/, API en azucar-api/)
 {
   "name": "mis-paginas",
+  "main": "azucar-api/worker.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./azucar-y-amor" }
+  "assets": { "directory": "./azucar-y-amor", "binding": "ASSETS" },
+  "d1_databases": [{ "binding": "DB", "database_name": "azucar-y-amor", "database_id": "683fd5de-ccf5-4077-9e54-b68f8af093d2" }],
+  "kv_namespaces": [{ "binding": "FOTOS", "id": "0e7d89c7c72948569f82504d6d2de156" }],
+  "observability": { "enabled": true }
 }

@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2231%22 fill=%22%23f7ecdc%22/%3E%3Ccircle cx=%2217%22 cy=%2227%22 r=%226%22 fill=%22%23b8683f%22/%3E%3Ccircle cx=%2247%22 cy=%2227%22 r=%226%22 fill=%22%23b8683f%22/%3E%3Cellipse cx=%2232%22 cy=%2238%22 rx=%2216%22 ry=%2214%22 fill=%22%23b8683f%22/%3E%3Cellipse cx=%2232%22 cy=%2243%22 rx=%227%22 ry=%225.5%22 fill=%22%23f3dccb%22/%3E%3Ccircle cx=%2226%22 cy=%2235%22 r=%222%22/%3E%3Ccircle cx=%2238%22 cy=%2235%22 r=%222%22/%3E%3C/svg%3E">
 <title>Azúcar &amp; Amor | Pastelería artesanal</title>
-<meta name="description" content="Pastelería artesanal en Zona Oeste. Tortas, cookies, tartas, budines, alfajores y boxes hechos a pedido.">
+<meta name="description" content="Pastelería artesanal en Buenos Aires, Zona Oeste. Tortas, tartas, cheesecakes, cookies, budines, cupcakes y galletitas decoradas. Envío o retiro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Azúcar &amp; Amor | Pastelería artesanal">
+<meta property="og:description" content="Pastelería artesanal en Buenos Aires, Zona Oeste. Tortas, tartas, cheesecakes, cookies, budines, cupcakes y galletitas decoradas. Envío o retiro.">
+<meta property="og:url" content="https://mis-paginas.christiangomez081976.workers.dev/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1650419424455-d0513aaf0dd6?auto=format&amp;q=80&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.7&amp;fp-y=.72&amp;fp-z=1.25&amp;w=1200&amp;h=630&amp;fm=jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..900,100;1,9..144,400..800,100&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
@@ -77,7 +84,7 @@ nav.links a:hover::after{transform:translateX(-50%) scale(1)}
 #sugar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .hero-copy{min-width:0}
-.hero h1{font-size:clamp(50px,8vw,112px);line-height:.9;font-weight:900;letter-spacing:-.035em;margin:20px 0 26px}
+.hero h1{font-size:clamp(50px,8vw,112px);line-height:.9;font-weight:900;letter-spacing:-.035em;margin:0 0 26px}
 .hero h1 .w{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
 .hero h1 .w:nth-child(2){animation-delay:.08s}
 .hero h1 .w:nth-child(3){animation-delay:.16s}
@@ -94,8 +101,8 @@ nav.links a:hover::after{transform:translateX(-50%) scale(1)}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(247,236,220,.14);font-size:14px;color:rgba(247,236,220,.7);animation:fadeUp .8s .85s both}
 .facts span{display:flex;align-items:center;gap:8px}
 .facts span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pistachio)}
-.hero-art{position:relative;justify-self:center;width:min(100%,440px);animation:fadeUp 1s .25s both}
-.arch{position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:428/470;background:var(--cream-2);box-shadow:0 40px 80px -30px rgba(0,0,0,.7);animation:float 6s ease-in-out infinite}
+.hero-art{position:relative;justify-self:center;width:min(100%,480px);animation:fadeUp 1s .25s both}
+.arch{position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:5/6;background:var(--cream-2);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
 .arch img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .hero-art:hover .arch img{transform:scale(1.1)}
 .arch-shadow{position:absolute;inset:18px -18px -18px 18px;border-radius:999px 999px 28px 28px;background:var(--choco-2);z-index:-1}
@@ -153,7 +160,7 @@ section.block{padding-block:clamp(72px,9vw,120px)}
 .stepper button{width:38px;height:38px;border:0;background:transparent;color:inherit;font-size:18px;font-weight:700;cursor:pointer;border-radius:50%}
 .stepper button:hover{background:var(--caramel)}
 .stepper output{min-width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
-.p-cookie{background:#f3dccb}.p-tarta{background:#f6e3c4}.p-torta{background:#f4d3d0}.p-budin{background:#efe2c9}.p-alfajor{background:#ead7cc}.p-box{background:#e3e6cf}
+.p-cookie{background:#f3dccb}.p-tarta{background:#f6e3c4}.p-torta{background:#f4d3d0}.p-budin{background:#efe2c9}.p-box{background:#e3e6cf}
 
 /* ---------- Tortas personalizadas ---------- */
 .custom{background:var(--choco);color:var(--cream);border-radius:36px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;position:relative;overflow:hidden}
@@ -255,6 +262,84 @@ footer .brand{color:var(--cream)}
 @supports (animation-timeline: view()){
   .reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 5% entry 40%}
 }
+/* ---------- Agregados: cuenta, personalizados, envíos ---------- */
+.acc{display:flex;gap:8px;align-items:center}
+.yo-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(247,236,220,.25);color:var(--cream);border-radius:999px;height:46px;padding:0 16px;font-weight:700;font-size:15px;cursor:pointer}
+.yo-btn:hover{border-color:var(--cream)}.yo-btn svg{width:18px;height:18px}.yo-btn span{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:480px){.yo-btn{width:46px;padding:0;justify-content:center}.yo-btn span{display:none}.brand{gap:9px}.brand-name strong{font-size:19px}}
+.oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.price{line-height:1.25}
+.item.wide{grid-column:span 2}
+.grid .item.wide:only-child{grid-column:1/-1;max-width:760px;flex-direction:row}
+.item.wide:only-child .pic{flex:0 0 40%;aspect-ratio:auto;min-height:210px}
+.item.wide:only-child .body{justify-content:center}.item.wide:only-child p{flex:none}
+@media (max-width:620px){
+  .grid{grid-template-columns:1fr 1fr;gap:12px}.item{border-radius:18px}.item .body{padding:14px}.item h4{font-size:18px}
+  .item .row{flex-direction:column;align-items:stretch;gap:8px}.item .add{width:100%}.item .stepper{display:flex;justify-content:space-between}
+  .grid .item.wide:only-child{flex-direction:column}.item.wide .pic{aspect-ratio:2/1}.item.wide .pic svg{width:30%}.item.wide:only-child .pic{flex:none;min-height:0}
+  .item .tag{left:10px;top:10px}
+}
+.custom{grid-template-columns:.8fr 1.2fr;align-items:start;overflow:visible}
+.custom::before{display:none}
+@media (max-width:860px){.custom{grid-template-columns:minmax(0,1fr);gap:28px;padding:32px 20px;border-radius:28px}}
+@media (min-width:861px){.lado{position:sticky!important;top:110px}}
+.custom h2{font-size:clamp(38px,4.6vw,62px)}
+.vista{background:var(--choco-2);border-radius:24px;padding:22px;display:grid;place-items:center;min-height:250px}
+.vista>svg{width:100%;max-width:320px;height:auto}
+@media (max-width:860px){.vista>svg{max-width:230px}}
+.cm{font:800 14px var(--f-body);fill:#2a1c17;paint-order:stroke;stroke:#fff8ee;stroke-width:5px;stroke-linejoin:round}
+.tier{animation:cae .4s cubic-bezier(.2,.8,.2,1) both}@keyframes cae{from{transform:translateY(-14px);opacity:.3}}
+.trio{display:flex;gap:4px;justify-content:center;width:100%}.trio svg{width:33%;max-width:120px}
+.tipos{display:flex;gap:6px;padding:5px;border-radius:999px;background:var(--choco-2);margin-bottom:26px}
+.tipos button{flex:1;border:0;background:transparent;color:inherit;font-weight:700;font-size:15px;padding:12px 8px;border-radius:999px;cursor:pointer}
+.tipos button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+#pers>h3{font-size:30px;font-weight:600}
+p.lbl,#pers label:not(.subir),.drawer label[for],dialog label{display:block;font-weight:700;font-size:15px;margin:20px 0 8px}
+p.lbl small,label small{font-weight:400;opacity:.7;margin-left:4px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:48px;justify-content:center;border:1.5px solid rgba(247,236,220,.28);background:transparent;color:var(--cream);border-radius:999px;padding:8px 15px;font-weight:700;font-size:15px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--cream)}.opt[aria-pressed=true]{background:var(--cream);border-color:var(--cream);color:var(--ink)}
+.opt:disabled{opacity:.28;cursor:not-allowed}.opt i{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.piso{border:0;border-top:1px solid rgba(247,236,220,.14);margin:0;padding:14px 0 18px;min-width:0;display:grid;gap:10px}
+.piso legend{float:left;font-weight:700;color:var(--rose);font-size:15px;padding:0}.piso legend+*{clear:both}
+#pers textarea,#pers input[type=number],.drawer input:not([type=radio]),.drawer select,.drawer textarea,dialog input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink);min-height:48px}
+#pers textarea,.drawer textarea{min-height:88px;resize:vertical}#pers input[type=number]{max-width:140px}
+.fotos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}#fotos{display:contents}
+.foto,.subir{width:92px;height:92px;border-radius:16px;position:relative;overflow:hidden}.foto img{width:100%;height:100%;object-fit:cover}
+.foto button{position:absolute;right:4px;top:4px;width:30px;height:30px;border-radius:50%;border:0;background:var(--choco);color:#fff;cursor:pointer;font-size:17px;line-height:1}
+.foto.cargando{display:grid;place-items:center;background:var(--choco-2);font-size:13px}
+.subir{border:2px dashed rgba(247,236,220,.4);display:grid;place-items:center;text-align:center;font-weight:700;font-size:14px;cursor:pointer;padding:8px}.subir:hover,.subir:focus-within{border-color:var(--cream)}
+.subir input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.aviso{font-size:15px;color:rgba(247,236,220,.8);margin:16px 0 0}
+.err{color:#b3202f;font-weight:700;font-size:15px;margin:10px 0}.err:empty{display:none}.custom .err{color:#ffb4a8}
+#pers .btn{margin-top:16px}
+.contacto{font-size:14.5px;margin:22px 0 0;opacity:.9}.contacto a{font-weight:700;white-space:nowrap}
+.envios{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}@media (max-width:860px){.envios{grid-template-columns:minmax(0,1fr);gap:20px}}
+.envios p{color:var(--ink-soft);max-width:32em}
+.envios ul{list-style:none;margin:0;padding:0}.envios li{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-top:1px solid var(--line)}.envios li:last-child{border-bottom:1px solid var(--line)}
+.envios li b{display:block;font-family:var(--f-display);font-size:22px;font-weight:650;line-height:1.2}.envios li small{color:var(--ink-soft);font-size:14.5px;line-height:1.45;display:block;margin-top:4px}.envios li strong{font-size:20px;font-variant-numeric:tabular-nums}
+.info a{color:var(--cream)}
+.final .datos{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center;font-family:var(--f-body);font-weight:700;font-size:17px;margin:22px auto 0}
+.fc{display:flex;flex-wrap:wrap;gap:6px 20px}
+.drawer{padding-bottom:0}.drawer:not(.on){box-shadow:none;visibility:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}.drawer .scroll{flex:1;overflow:auto;overscroll-behavior:contain;margin:0 -22px;padding:0 22px calc(24px + env(safe-area-inset-bottom,0px))}
+.lines{overflow:visible}.lines .empty{display:block;border:0}.lines li.cu{align-items:flex-start}.lines small{display:block;overflow-wrap:anywhere;line-height:1.45}
+.mini{display:flex;gap:6px;margin-top:8px}.mini img{width:52px;height:52px;object-fit:cover;border-radius:10px}
+.link{border:0;background:none;padding:8px 0;color:var(--caramel-deep);font-weight:700;font-size:14.5px;text-decoration:underline;cursor:pointer;text-align:left}
+#avisoCuenta{margin-top:12px}
+.radios{display:flex;gap:8px}.radios label{flex:1;margin:0;position:relative;cursor:pointer}.radios input{position:absolute;opacity:0;inset:0}
+.radios span{display:grid;place-items:center;text-align:center;min-height:50px;padding:6px 10px;border:1.5px solid var(--line);border-radius:14px;font-weight:700;font-size:15px;background:#fff}
+.radios input:checked+span{border-color:var(--caramel);background:#fbe9dd}.radios input:focus-visible+span{outline:2px solid var(--caramel);outline-offset:2px}
+.total{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}.total div{display:flex;justify-content:space-between;gap:16px;padding:4px 0}.total b{text-align:right}
+.full{width:100%;margin-top:14px}.btn:disabled{opacity:.6}.btn-ghost{border-color:var(--line);background:transparent;color:var(--ink)}
+#hecho{text-align:center;padding:36px 0 10px;outline:0}#hecho .oso{width:92px;height:92px}#hecho h3{font-size:30px;margin:14px 0 8px}#okBtns{display:grid;gap:10px;margin-top:20px}
+dialog{border:0;border-radius:28px;background:var(--cream-2);color:var(--ink);padding:28px 24px;width:min(420px,calc(100% - 24px));max-height:calc(100dvh - 32px);overflow:auto}
+dialog::backdrop{background:rgba(31,21,18,.6)}dialog .x{position:absolute;right:18px;top:18px}dialog h2{font-size:34px;margin-bottom:20px}dialog .tipos{background:var(--cream);margin-bottom:8px}dialog .tipos button[aria-pressed=true]{background:var(--choco);color:var(--cream)}
+#misPedidos{list-style:none;padding:0;margin:8px 0}#misPedidos li{padding:12px 0;border-top:1px solid var(--line)}#misPedidos small{display:block;color:var(--ink-soft)}
+#olvide{display:inline-block;margin-top:8px}
+.flota{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#073b16;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.5)}.flota svg{width:32px;height:32px}
+@media (max-width:480px){footer{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+[hidden]{display:none!important}
+
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .squiggle path{stroke-dashoffset:0}
@@ -276,12 +361,15 @@ footer .brand{color:var(--cream)}
       <ellipse cx="32" cy="41" rx="2.4" ry="1.8" fill="#1f1512"/>
       <circle cx="21" cy="41" r="2.2" fill="#e3a99b" opacity=".8"/><circle cx="43" cy="41" r="2.2" fill="#e3a99b" opacity=".8"/>
     </symbol>
-    <symbol id="i-cookie" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="#c98a52"/><circle cx="50" cy="50" r="38" fill="none" stroke="#a96d3b" stroke-width="4"/><g fill="#3b2219"><circle cx="36" cy="38" r="6"/><circle cx="60" cy="33" r="5"/><circle cx="64" cy="58" r="6"/><circle cx="42" cy="64" r="5"/><circle cx="51" cy="49" r="4"/></g></symbol>
-    <symbol id="i-tarta" viewBox="0 0 100 100"><path d="M14 52h72l-8 26H22z" fill="#d9a35c"/><path d="M14 52h72" stroke="#b07a3a" stroke-width="5"/><path d="M18 52c0-10 14-18 32-18s32 8 32 18z" fill="#f6d36a"/><path d="M30 40c6-12 12-12 20-2 8-10 14-10 20 2" fill="#fff8e6"/></symbol>
-    <symbol id="i-torta" viewBox="0 0 100 100"><rect x="18" y="46" width="64" height="34" rx="6" fill="#f4c2bb"/><rect x="18" y="62" width="64" height="6" fill="#e3a99b"/><path d="M18 50c6 6 10 6 16 0s10-6 16 0 10 6 16 0 10-6 16 0V46H18z" fill="#fff"/><rect x="47" y="24" width="6" height="22" rx="2" fill="#a9c08b"/><path d="M50 12c5 6 5 10 0 12-5-2-5-6 0-12z" fill="#f6b04c"/></symbol>
-    <symbol id="i-budin" viewBox="0 0 100 100"><path d="M16 46h68l-6 34H22z" fill="#e2b26a"/><path d="M16 46c4-16 18-22 34-22s30 6 34 22z" fill="#c98a52"/><path d="M24 40c8 4 14-2 22 2s16-2 22 2 10-2 12 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
-    <symbol id="i-alfajor" viewBox="0 0 100 100"><ellipse cx="50" cy="64" rx="36" ry="12" fill="#6b3d2a"/><rect x="14" y="48" width="72" height="12" fill="#f0dcc0"/><ellipse cx="50" cy="48" rx="36" ry="12" fill="#7a4632"/><ellipse cx="50" cy="46" rx="22" ry="6" fill="#8f5640"/></symbol>
-    <symbol id="i-box" viewBox="0 0 100 100"><rect x="16" y="40" width="68" height="42" rx="4" fill="#d9b48a"/><path d="M12 32h76v12H12z" fill="#c69b6b"/><rect x="45" y="32" width="10" height="50" fill="#e3a99b"/><path d="M50 32c-10-14-22-10-16-2 3 4 16 2 16 2zm0 0c10-14 22-10 16-2-3 4-16 2-16 2z" fill="#e3a99b"/></symbol>
+    <symbol id="i-cookie" viewBox="0 0 100 100"><path d="M50 11c9-2 17 3 23 8s14 10 15 20-1 16-3 24-10 15-18 20-18 6-27 4-17-6-22-14-8-17-6-27 6-17 13-24 15-9 25-11z" style="fill:var(--a)"/><path d="M50 11c9-2 17 3 23 8s14 10 15 20-1 16-3 24-10 15-18 20-18 6-27 4-17-6-22-14" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="5"/><g style="fill:var(--b)"><path d="M30 34l9-5 6 7-6 8-9-2zM56 24l9 1 2 8-8 3-6-5zM62 50l10-2 5 8-7 7-9-4zM36 58l9-2 5 8-6 7-9-4zM49 43l7 1 1 6-6 2-4-4zM22 50l5 1 1 5-5 1zM56 72l6-1 2 5-5 3z"/></g></symbol>
+    <symbol id="i-tarta" viewBox="0 0 100 100"><path d="M12 50h76l-9 27c-1 3-3 4-6 4H27c-3 0-5-1-6-4z" fill="#d9a35c"/><path d="M26 55l4 22M38 55l2 23M50 55v23M62 55l-2 23M74 55l-4 22" stroke="#b07a3a" stroke-width="2.500"/><ellipse cx="50" cy="48" rx="40" ry="14" fill="#c98f49"/><ellipse cx="50" cy="46" rx="34" ry="10.500" style="fill:var(--a)"/><g style="fill:var(--b)"><circle cx="50" cy="38" r="7"/><circle cx="34" cy="42" r="5.500"/><circle cx="66" cy="42" r="5.500"/><circle cx="42" cy="48" r="4.500"/><circle cx="58" cy="48" r="4.500"/></g></symbol>
+    <symbol id="i-torta" viewBox="0 0 100 100"><ellipse cx="50" cy="83" rx="44" ry="6" fill="#fff" fill-opacity=".7"/><rect x="17" y="38" width="66" height="44" rx="5" style="fill:var(--a)"/><path d="M17 53h66v5H17zM17 68h66v5H17z" style="fill:var(--b)"/><path d="M17 45v-5c0-5 3-7 7-7h52c4 0 7 2 7 7v5c-5 8-9 8-13 0-4 9-9 9-13 0-4 7-9 7-13 0-4 9-9 9-13 0-5 8-9 8-14 0z" style="fill:var(--b)"/><circle cx="50" cy="28" r="7" fill="#c22b4c"/><circle cx="36" cy="30" r="5" fill="#d8344a"/><circle cx="64" cy="30" r="5" fill="#d8344a"/></symbol>
+    <symbol id="i-cheese" viewBox="0 0 100 100"><ellipse cx="50" cy="80" rx="42" ry="7" fill="#fff" fill-opacity=".7"/><path d="M14 44l72-12v34L14 78z" style="fill:var(--b)"/><path d="M14 69l72-12v9L14 78z" fill="#b07a3a"/><path d="M14 44L50 22l36 10z" style="fill:var(--a)"/><path d="M14 44l72-12v6c-5 6-8 3-12 1-3 9-9 9-12 2-5 7-9 5-12 1-4 10-10 9-13 2-5 6-8 5-11 2-4 5-9 4-12 1z" style="fill:var(--a)"/></symbol>
+    <symbol id="i-petit" viewBox="0 0 100 100"><path d="M22 56h56l-6 25H28z" fill="#fff"/><path d="M30 56l3 25M42 56l1 25M58 56l-1 25M70 56l-3 25" stroke="#e3cdb0" stroke-width="2.500"/><path d="M24 57c-3-16 9-26 26-26s29 10 26 26z" style="fill:var(--a)"/><circle cx="50" cy="28" r="9" style="fill:var(--b)"/><circle cx="37" cy="42" r="3" style="fill:var(--b)"/><circle cx="63" cy="42" r="3" style="fill:var(--b)"/><circle cx="50" cy="48" r="3" style="fill:var(--b)"/></symbol>
+    <symbol id="i-cupcake" viewBox="0 0 100 100"><path d="M24 56h52l-8 30H32z" style="fill:var(--b)"/><path d="M34 57l4 29M45 57l1 29M55 57l-1 29M66 57l-4 29" stroke="#000" stroke-opacity=".15" stroke-width="3"/><path d="M20 58c-6-10 3-16 8-16-3-9 6-14 11-13 0-8 7-13 13-17 0 6 11 9 10 17 7 0 12 6 9 13 7 0 14 7 9 16z" style="fill:var(--a)"/><path d="M28 43c14 6 32 5 43-1M39 30c8 4 16 3 23-1" stroke="#000" stroke-opacity=".12" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-glasa" viewBox="0 0 100 100"><path d="M50 88C22 68 9 52 11 35c2-15 24-22 39-4 15-18 37-11 39 4 2 17-11 33-39 53z" fill="#d9a35c"/><path d="M50 79C27 62 17 50 18 37c2-11 19-15 32 4 13-19 30-15 32-4 1 13-9 25-32 42z" style="fill:var(--a)"/><path d="M50 71C32 57 25 49 26 40c1-7 12-9 24 9 12-18 23-16 24-9 1 9-6 17-24 31z" fill="none" style="stroke:var(--b)" stroke-width="2.500" stroke-dasharray=".1 6" stroke-linecap="round"/></symbol>
+    <symbol id="i-budin" viewBox="0 0 100 100"><path d="M12 48h76l-6 32c-1 3-2 4-5 4H23c-3 0-4-1-5-4z" style="fill:var(--a)"/><path d="M12 49c1-17 18-25 38-25s37 8 38 25z" style="fill:var(--a)"/><path d="M12 49c1-17 18-25 38-25s37 8 38 25z" fill="#000" fill-opacity=".1"/><path d="M20 38c5-9 17-14 30-14s25 5 30 14c-3 10-8 9-11 2-4 11-9 10-13 1-4 9-10 9-13 0-4 9-9 8-12-1-4 7-8 6-11-2z" style="fill:var(--b)"/><g style="fill:var(--b)"><circle cx="30" cy="62" r="2.800"/><circle cx="47" cy="69" r="2.800"/><circle cx="62" cy="60" r="2.800"/><circle cx="73" cy="71" r="2.800"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 100 100"><rect x="16" y="40" width="68" height="42" rx="4" style="fill:var(--a)"/><path d="M12 32h76v12H12z" fill="#c69b6b"/><g style="fill:var(--b)"><rect x="45" y="32" width="10" height="50"/><path d="M50 32c-10-14-22-10-16-2 3 4 16 2 16 2zm0 0c10-14 22-10 16-2-3 4-16 2-16 2z"/></g></symbol>
   </defs>
 </svg>
 
@@ -293,11 +381,13 @@ footer .brand{color:var(--cream)}
     </a>
     <nav class="links" aria-label="Secciones">
       <a href="#menu">Menú</a>
-      <a href="#tortas">Tortas</a>
+      <a href="#personalizar">Personalizados</a>
       <a href="#como-pedir">Cómo pedir</a>
+      <a href="#envios">Envíos</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <button class="cart-btn" id="cartBtn" type="button" aria-label="Ver mi pedido"><span class="lbl">Mi pedido</span><span class="count" id="count">0</span></button>
+    <div class="acc"><button class="yo-btn" id="yoBtn" type="button" aria-label="Mi cuenta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Entrar</span></button>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Ver mi pedido"><span class="lbl">Mi pedido</span><span class="count" id="count">0</span></button></div>
   </div>
 </header>
 
@@ -306,38 +396,28 @@ footer .brand{color:var(--cream)}
     <canvas id="sugar" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="hero-copy">
-        <div class="eyebrow" style="color:var(--rose)">Zona Oeste · Hecho a pedido</div>
         <h1>
           <span class="w">Momentos</span> <span class="w">más</span> <span class="w">dulces,</span>
           <span class="soft"><span class="w">sonrisas</span> <span class="w">más grandes.</span>
             <svg class="squiggle" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18c40-14 70 10 110 0s70-14 110 0 70 12 110 0 70-14 110 0 60 10 150-4"/></svg>
           </span>
         </h1>
-        <p class="lead">Tortas, cookies, tartas, budines, alfajores y boxes hechos para festejar, regalar, compartir o darse un gusto.</p>
+        <p class="lead">Tortas, tartas, cookies, cupcakes y budines para festejar, regalar, compartir o darse un gusto.</p>
         <div class="ctas">
           <a class="btn btn-caramel" href="#menu">Explorar el menú <span class="arr">→</span></a>
-          <a class="btn btn-line wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero contarles una idea para una torta personalizada." href="#" target="_blank" rel="noopener">Contanos tu idea</a>
+          <a class="btn btn-line" href="#personalizar">Armá tu torta</a>
         </div>
-        <div class="facts"><span>100% artesanal</span><span>Tortas personalizadas</span><span>Envío o retiro en Zona Oeste</span></div>
+        <div class="facts"><span>Envío o retiro</span><span>Buenos Aires, Zona Oeste</span></div>
       </div>
       <div class="hero-art">
         <div class="arch-shadow"></div>
-        <div class="arch"><img src="hero.jpg" alt="Torta de tres pisos con frutillas, arándanos y merengue, rodeada de cookies, brownies, tartaletas y macarons"></div>
-        <svg class="seal" viewBox="0 0 132 132" aria-hidden="true">
-          <defs><path id="ring" d="M66 66m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs>
-          <circle cx="66" cy="66" r="64" fill="#f7ecdc"/>
-          <text font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="10.5" fill="#8f4a29"><textPath href="#ring" textLength="306" lengthAdjust="spacing">HECHO CON AMOR · 100% ARTESANAL · </textPath></text>
-        </svg>
-        <div class="seal-core"><span>hecho<br>a mano</span></div>
+        <div class="arch"><img src="https://images.unsplash.com/photo-1650419424455-d0513aaf0dd6?auto=format&amp;q=80&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.7&amp;fp-y=.72&amp;fp-z=1.25&amp;w=900&amp;h=1080" width="900" height="1080" fetchpriority="high" onerror="this.onerror=null;this.src='hero.jpg'" alt="Torta de vainilla con capas de crema y frutillas, cubierta de frutos rojos"></div>
       </div>
     </div>
   </section>
 
   <div class="band" aria-hidden="true">
-    <div class="band-track">
-      <span>Tortas personalizadas</span><span>Cookies</span><span>Tartas</span><span>Budines</span><span>Alfajores</span><span>Boxes</span>
-      <span>Tortas personalizadas</span><span>Cookies</span><span>Tartas</span><span>Budines</span><span>Alfajores</span><span>Boxes</span>
-    </div>
+    <div class="band-track"><span>Tortas</span><span>Tartas</span><span>Cheesecakes</span><span>Cookies</span><span>Petit fours</span><span>Cupcakes</span><span>Galletitas royal icing</span><span>Budines</span><span>Tortas</span><span>Tartas</span><span>Cheesecakes</span><span>Cookies</span><span>Petit fours</span><span>Cupcakes</span><span>Galletitas royal icing</span><span>Budines</span></div>
   </div>
 
   <section class="block" id="menu">
@@ -347,28 +427,45 @@ footer .brand{color:var(--cream)}
           <div class="eyebrow">Elegí lo que te gusta</div>
           <h2 style="margin-top:16px">Nuestro menú, <em class="sweet">a tu manera.</em></h2>
         </div>
-        <p>Filtrá por categoría, elegí cantidades y armá tu pedido. Te confirmamos disponibilidad y precio final por WhatsApp.</p>
+        <p>Filtrá por categoría, elegí cantidades y armá tu pedido. Te confirmamos el precio final por WhatsApp o por mail.</p>
       </div>
+      <div id="menuTop"></div>
       <div class="filters" role="toolbar" aria-label="Filtrar el menú" id="filters"></div>
       <div id="catalog"></div>
     </div>
   </section>
 
-  <section class="block" id="tortas" style="padding-top:0">
+  <section class="block" id="personalizar" style="padding-top:0">
     <div class="wrap">
-      <div class="custom reveal">
-        <div class="intro">
-          <div class="eyebrow">Una torta, una historia</div>
-          <h2>Tortas <em>personalizadas.</em></h2>
-          <p>No se agregan como un producto común porque cada diseño se piensa y se cotiza especialmente para vos.</p>
-          <a class="btn btn-caramel wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero pedir una torta personalizada. Fecha: … / Personas: … / Ocasión: …" href="#" target="_blank" rel="noopener">Pedir mi torta <span class="arr">→</span></a>
+      <div class="custom">
+        <div class="lado">
+          <div class="eyebrow">Personalizados</div>
+          <h2>Diseñalo <em>a tu gusto.</em></h2>
+          <div class="vista" id="vista"></div>
         </div>
-        <ol class="steps">
-          <li><span class="n">1</span><h3>Contanos el plan</h3><p>Fecha, cantidad de personas, ocasión y una referencia si ya tenés una idea.</p></li>
-          <li><span class="n">2</span><h3>Definimos cada detalle</h3><p>Elegimos tamaño, sabor, relleno, colores, estilo y nivel de decoración.</p></li>
-          <li><span class="n">3</span><h3>Recibís la propuesta</h3><p>Te confirmamos disponibilidad, presupuesto y la seña para reservar la fecha.</p></li>
-          <li><span class="n">4</span><h3>Coordinamos la entrega</h3><p>Acordamos día, horario y envío o retiro en Zona Oeste.</p></li>
-        </ol>
+        <form id="pers" novalidate>
+          <div class="tipos" id="tipos" role="group" aria-label="¿Qué querés personalizar?">
+            <button type="button" data-t="torta">Torta</button><button type="button" data-t="cupcakes">Cupcakes</button><button type="button" data-t="galletitas">Galletitas</button>
+          </div>
+          <h3 id="persTit"></h3>
+          <div id="soloTorta">
+            <p class="lbl">¿Cuántos pisos querés?</p>
+            <div class="opts" id="nPisos"></div>
+            <p class="lbl">Tamaño y bizcochuelo de cada piso</p>
+            <div id="pisos"></div>
+          </div>
+          <div id="soloCant" hidden><label for="cant" id="lblCant"></label><input id="cant" name="cant" type="number" inputmode="numeric" min="1" max="999" value="12"></div>
+          <p class="lbl">Tu referencia <small>una foto, un texto o las dos cosas</small></p>
+          <div class="fotos"><span id="fotos"></span><label class="subir" id="subir"><input type="file" id="file" accept="image/*" multiple>+ Subir foto</label></div>
+          <label class="oculto" for="idea">Contanos cómo lo querés</label>
+          <textarea id="idea" name="idea" maxlength="600"></textarea>
+          <label for="com" id="lblCom"></label>
+          <textarea id="com" name="com" maxlength="600"></textarea>
+          <p class="aviso">El precio depende del pedido: te lo mandamos por WhatsApp o por mail.</p>
+          <p class="err" id="errPers" role="alert"></p>
+          <button class="btn btn-caramel" type="submit">Sumar a mi pedido <span class="arr">→</span></button>
+          <p class="contacto">¿Otra duda? Hablanos: <a class="wa-direct" href="#" target="_blank" rel="noopener">WhatsApp <span data-tel></span></a> · <a data-mail href="#"></a></p>
+        </form>
       </div>
     </div>
   </section>
@@ -383,9 +480,9 @@ footer .brand{color:var(--cream)}
         <div class="eyebrow">Cómo pedir</div>
         <h2>Simple, claro y <em class="sweet">personalizado.</em></h2>
         <ol>
-          <li><div><h3>Armá tu selección</h3><p>Recorré las secciones y sumá al pedido los productos y cantidades que querés.</p></div></li>
-          <li><div><h3>Enviala por WhatsApp</h3><p>Recibimos la lista con las cantidades y te confirmamos precio y disponibilidad.</p></div></li>
-          <li><div><h3>Coordinamos la entrega</h3><p>Acordamos la fecha y el envío o retiro en Zona Oeste.</p></div></li>
+          <li><div><h3>Armá tu selección</h3><p>Sumá productos del menú o diseñá tu torta, tus cupcakes o tus galletitas.</p></div></li>
+          <li><div><h3>Mandanos el pedido</h3><p>Dejás tu mail y nos llega por WhatsApp o por mail. Te respondemos con el precio y la disponibilidad.</p></div></li>
+          <li><div><h3>Coordinamos la entrega</h3><p>Acordamos la fecha y el envío, o el retiro en Zona Oeste.</p></div></li>
         </ol>
         <button class="btn btn-caramel" type="button" id="openCart2">Ver mi pedido <span class="arr">→</span></button>
       </div>
@@ -397,8 +494,8 @@ footer .brand{color:var(--cream)}
       <article class="reveal">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
         <div class="eyebrow">Delivery</div>
-        <h3>El envío se cotiza según la zona.</h3>
-        <p>Decinos tu localidad y te confirmamos el costo junto con el pedido.</p>
+        <h3>El envío depende de tu zona.</h3>
+        <p>Llegamos a CABA y al Gran Buenos Aires. <a href="#envios">Mirá cuánto sale</a>.</p>
       </article>
       <article class="reveal">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M2 9h20M12 9v12M12 9C9 3 5 5 7 8m5 1c3-6 7-4 5-1"/></svg></div>
@@ -427,6 +524,14 @@ footer .brand{color:var(--cream)}
     </div>
   </section>
 
+  <section class="block" id="envios" style="padding-top:0">
+    <div class="wrap envios">
+      <div><div class="eyebrow">Envío o retiro</div><h2 style="margin:16px 0 20px">Te lo llevamos <em class="sweet">a casa.</em></h2>
+      <p>Salimos de Buenos Aires, Zona Oeste, y llegamos a CABA y al Gran Buenos Aires. Retirar no tiene costo.</p><p>Son valores estimados. Las tortas de varios pisos pueden necesitar un viaje en auto: te confirmamos el costo antes de cerrar el pedido.</p></div>
+      <ul id="tablaEnvios"></ul>
+    </div>
+  </section>
+
   <section class="block" id="preguntas" style="background:var(--cream-2)">
     <div class="wrap">
       <div style="text-align:center;margin-bottom:40px">
@@ -434,10 +539,11 @@ footer .brand{color:var(--cream)}
         <h2 style="margin-top:16px">Todo lo que <em class="sweet">querés saber.</em></h2>
       </div>
       <div class="faq">
-        <details name="faq"><summary>¿Hacen envíos? <i aria-hidden="true"></i></summary><p>Sí. El envío se cotiza según tu localidad y te confirmamos el costo junto con el pedido. También podés retirar en Zona Oeste.</p></details>
+        <details name="faq"><summary>¿Hacen envíos? <i aria-hidden="true"></i></summary><p>Sí, a CABA y al Gran Buenos Aires. Al elegir tu partido en el pedido ves el costo estimado. También podés retirar en Zona Oeste.</p></details>
         <details name="faq"><summary>¿Con cuánta anticipación tengo que pedir? <i aria-hidden="true"></i></summary><p>Cuanto antes, mejor: trabajamos a pedido y las fechas se reservan por orden de llegada. Para tortas personalizadas, escribinos apenas tengas la fecha.</p></details>
-        <details name="faq"><summary>¿Cómo reservo una torta personalizada? <i aria-hidden="true"></i></summary><p>Nos contás fecha, cantidad de personas y la idea. Te enviamos la propuesta con el presupuesto y la seña para reservar la fecha.</p></details>
-        <details name="faq"><summary>¿Los precios del menú son finales? <i aria-hidden="true"></i></summary><p>Te confirmamos el precio final y la disponibilidad por WhatsApp cuando recibimos tu pedido.</p></details>
+        <details name="faq"><summary>¿Cómo reservo una torta personalizada? <i aria-hidden="true"></i></summary><p>La diseñás en la sección Personalizados: pisos, tamaño, sabor y tu referencia. Te enviamos el presupuesto y la seña para reservar la fecha.</p></details>
+        <details name="faq"><summary>¿Los precios del menú son finales? <i aria-hidden="true"></i></summary><p>Te confirmamos el precio final y la disponibilidad por WhatsApp o por mail cuando recibimos tu pedido.</p></details>
+        <details name="faq"><summary>¿Para qué usan mi mail? <i aria-hidden="true"></i></summary><p>Para responderte por tu pedido y que puedas ver lo que pediste. Si querés que borremos tu cuenta y tus datos, escribinos.</p></details>
         <details name="faq"><summary>¿Puedo pedirlo para regalo? <i aria-hidden="true"></i></summary><p>¡Claro! Avisanos y lo tenemos en cuenta para la presentación y el mensaje.</p></details>
       </div>
     </div>
@@ -449,6 +555,7 @@ footer .brand{color:var(--cream)}
       <h2>Tu próximo festejo empieza <em style="font-style:italic;font-weight:420">acá.</em></h2>
       <p>Escribinos por WhatsApp y armamos juntos algo rico para ese día.</p>
       <a class="btn btn-caramel wa-direct" data-msg="¡Hola Azúcar & Amor! Quiero hacer una consulta." href="#" target="_blank" rel="noopener">Escribinos por WhatsApp <span class="arr">→</span></a>
+      <p class="datos"><a class="wa-direct" href="#" target="_blank" rel="noopener" data-tel></a><a data-mail href="#"></a></p>
     </div>
   </section>
 </main>
@@ -456,196 +563,66 @@ footer .brand{color:var(--cream)}
 <footer>
   <div class="wrap">
     <a class="brand" href="#inicio"><svg class="bear" aria-hidden="true"><use href="#bear"/></svg><span class="brand-name"><strong>Azúcar &amp; Amor</strong><small>Pastelería artesanal</small></span></a>
-    <span>Zona Oeste · Hecho a pedido</span>
+    <span>Envío o retiro · Buenos Aires, Zona Oeste</span>
+    <span class="fc"><a class="wa-direct" href="#" target="_blank" rel="noopener">WhatsApp <span data-tel></span></a><a data-mail href="#"></a></span>
     <a href="#inicio" style="text-decoration:none">Volver arriba ↑</a>
   </div>
 </footer>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Mi pedido" aria-hidden="true">
+<aside class="drawer" id="drawer" aria-label="Mi pedido" inert>
   <header><h2>Mi pedido</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar">×</button></header>
-  <ul class="lines" id="lines"></ul>
-  <label for="orderNote">¿Algún detalle? Fecha, localidad, si es para regalo…</label>
-  <textarea id="orderNote" placeholder="Ej.: Para el sábado 14, envío a Morón. Es para regalo."></textarea>
-  <a class="btn send" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
-  <p class="note">Te confirmamos precio final y disponibilidad por WhatsApp.</p>
+  <div class="scroll">
+    <div id="armando">
+      <ul class="lines" id="lines"></ul>
+      <form id="checkout">
+        <p class="lbl">¿Cómo lo recibís?</p>
+        <div class="radios"><label><input type="radio" name="entrega" value="retiro" checked><span>Retiro en Zona Oeste</span></label><label><input type="radio" name="entrega" value="envio"><span>Envío</span></label></div>
+        <div id="lugarBox" hidden><label for="lugar">¿A qué partido?</label><select id="lugar"></select></div>
+        <button type="button" class="link" id="avisoCuenta">Creá tu cuenta para guardar tus datos y ver tus pedidos</button>
+        <label for="cNom">Nombre</label><input id="cNom" name="nombre" required minlength="2" maxlength="80" autocomplete="name">
+        <label for="cMail">Mail</label><input id="cMail" name="email" type="email" required maxlength="120" autocomplete="email">
+        <label for="cTel">WhatsApp <small>opcional</small></label><input id="cTel" name="tel" type="tel" maxlength="30" autocomplete="tel">
+        <label for="cNota">Fecha y detalles</label><textarea id="cNota" name="notas" maxlength="1500" placeholder="Ej.: para el sábado 16 a la tarde. Es para regalo."></textarea>
+        <p class="lbl">¿Por dónde te mandamos el precio?</p>
+        <div class="radios"><label><input type="radio" name="respuesta" value="whatsapp" checked><span>WhatsApp</span></label><label><input type="radio" name="respuesta" value="mail"><span>Mail</span></label></div>
+        <div class="total" id="total"></div>
+        <p class="err" id="errPedido" role="alert"></p>
+        <button class="btn btn-caramel full" id="send" type="submit">Hacer el pedido</button>
+      </form>
+    </div>
+    <div id="hecho" hidden tabindex="-1">
+      <svg class="oso" aria-hidden="true"><use href="#bear"/></svg>
+      <h3>Pedido <span id="num"></span> guardado</h3>
+      <p>Falta un paso: mandanos el mensaje, que ya está escrito, y te respondemos con el precio.</p>
+      <div id="okBtns"><a id="okWa" target="_blank" rel="noopener" href="#">Mandar por WhatsApp</a><a id="okMail" href="#">Mandar por mail</a></div>
+    </div>
+    <p class="contacto">¿Otra duda? Hablanos: <a class="wa-direct" href="#" target="_blank" rel="noopener">WhatsApp <span data-tel></span></a> · <a data-mail href="#"></a></p>
+  </div>
 </aside>
 
-<script>
-(function(){
-  // Número de WhatsApp (formato internacional, sin + ni espacios). Ej.: "5491112345678"
-  var WA = "";
-  function waLink(msg){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg); }
-  document.querySelectorAll(".wa-direct").forEach(function(a){ a.href = waLink(a.dataset.msg); });
+<dialog id="cuenta" aria-label="Mi cuenta">
+  <button class="x" id="cerrarCuenta" type="button" aria-label="Cerrar">×</button>
+  <h2>Mi cuenta</h2>
+  <div id="sinCuenta">
+    <div class="tipos" id="modos"><button type="button" data-m="entrar">Entrar</button><button type="button" data-m="crear">Crear cuenta</button></div>
+    <form id="formCuenta">
+      <div id="soloCrear" hidden><label for="uNom">Nombre</label><input id="uNom" name="nombre" maxlength="80" autocomplete="name"><label for="uTel">WhatsApp <small>opcional</small></label><input id="uTel" name="tel" type="tel" maxlength="30" autocomplete="tel"></div>
+      <label for="uMail">Mail</label><input id="uMail" name="email" type="email" required maxlength="120" autocomplete="username">
+      <label for="uClave" id="lblClave">Contraseña</label><input id="uClave" name="clave" type="password" required maxlength="100">
+      <p class="err" id="errCuenta" role="alert"></p>
+      <button class="btn btn-caramel full" id="btCuenta" type="submit">Entrar</button>
+      <a class="link wa-direct" id="olvide" data-msg="¡Hola Azúcar &amp; Amor! Me olvidé la contraseña de mi cuenta. Mi mail es: " href="#" target="_blank" rel="noopener">Me olvidé la contraseña</a>
+    </form>
+  </div>
+  <div id="conCuenta" hidden><p id="yoDatos"></p><h3>Mis pedidos</h3><ul id="misPedidos"></ul><button type="button" class="btn btn-ghost full" id="salir">Salir</button></div>
+</dialog>
 
-  var ICON = {cookies:"i-cookie", tartas:"i-tarta", tortas:"i-torta", budines:"i-budin", alfajores:"i-alfajor", boxes:"i-box"};
-  var PIC = {cookies:"p-cookie", tartas:"p-tarta", tortas:"p-torta", budines:"p-budin", alfajores:"p-alfajor", boxes:"p-box"};
-  var CATS = [
-    {id:"cookies", name:"Cookies", desc:"Grandes, tiernas por dentro y con sabores para elegir.", items:[
-      {n:"Cookie clásica", d:"Con chips de chocolate semiamargo.", tag:"Favorita"},
-      {n:"Cookie doble chocolate", d:"Masa de cacao con trozos de chocolate."},
-      {n:"Cookie red velvet", d:"Con chips de chocolate blanco."},
-      {n:"Cookie de pistacho", d:"Con pistachos tostados."}]},
-    {id:"tartas", name:"Tartas y cuadraditos", desc:"Para la merienda, la mesa dulce o para compartir.", items:[
-      {n:"Lemon pie", d:"Crema de limón y merengue tostado."},
-      {n:"Brownie", d:"Húmedo, con nueces."},
-      {n:"Tarta frutal", d:"Crema pastelera y frutas de estación."},
-      {n:"Cuadrado de coco y dulce de leche", d:"Base de masa sablée."}]},
-    {id:"tortas", name:"Tortas clásicas", desc:"Las de siempre, para cualquier festejo.", items:[
-      {n:"Chocotorta", d:"Galletitas de chocolate, dulce de leche y queso crema.", tag:"Clásica"},
-      {n:"Torta Rogel", d:"Capas finas y mucho dulce de leche."},
-      {n:"Torta de frutillas y crema", d:"Bizcochuelo, crema y frutillas frescas."}]},
-    {id:"budines", name:"Budines y muffins", desc:"Para acompañar el mate o el café.", items:[
-      {n:"Budín de limón", d:"Con glaseado de limón."},
-      {n:"Budín marmolado", d:"Vainilla y chocolate."},
-      {n:"Muffins", d:"Por media docena, sabores surtidos."}]},
-    {id:"alfajores", name:"Alfajores", desc:"Rellenos con dulce de leche.", items:[
-      {n:"Alfajores de maicena", d:"Con coco rallado."},
-      {n:"Alfajores de chocolate", d:"Bañados en chocolate semiamargo."}]},
-    {id:"boxes", name:"Boxes", desc:"Para regalar o darse un gusto.", items:[
-      {n:"Box desayuno", d:"Una selección dulce para empezar el día.", tag:"Para regalar"},
-      {n:"Box merienda", d:"Cookies, cuadraditos y budín para compartir."}]}
-  ];
+<a class="flota wa-direct" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.500 19z"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500l1-1.600-2-1-1 .8c-.9-.4-1.500-1-1.900-1.900l.8-1-1-2z"/></svg></a>
 
-  var cart = {}; // key -> {n, cat, q}
-  var catalog = document.getElementById("catalog"), filters = document.getElementById("filters");
-
-  function chip(id, label, on){
-    var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = label;
-    b.setAttribute("aria-pressed", on ? "true" : "false"); b.dataset.f = id; filters.appendChild(b);
-  }
-  chip("all", "Todo el menú", true);
-  CATS.forEach(function(c){ chip(c.id, c.name, false); });
-
-  CATS.forEach(function(c){
-    var sec = document.createElement("div"); sec.className = "cat"; sec.dataset.cat = c.id;
-    sec.innerHTML = '<div class="cat-head"><h3>' + c.name + '</h3><small>' + c.items.length + (c.items.length === 1 ? " opción" : " opciones") + '</small></div><p class="cat-desc">' + c.desc + '</p><div class="grid"></div>';
-    var grid = sec.querySelector(".grid");
-    catalog.appendChild(sec);
-    c.items.forEach(function(it, i){
-      var key = c.id + "-" + i;
-      var card = document.createElement("article"); card.className = "item reveal";
-      card.innerHTML = '<div class="pic ' + PIC[c.id] + '">' + (it.tag ? '<span class="tag">' + it.tag + '</span>' : '') +
-        '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#' + ICON[c.id] + '"/></svg></div>' +
-        '<div class="body"><h4></h4><p></p><div class="row"><span class="price">Precio a confirmar</span><span class="ctrl" data-key="' + key + '"></span></div></div>';
-      card.querySelector("h4").textContent = it.n; card.querySelector("p").textContent = it.d;
-      grid.appendChild(card);
-      cart[key] = {n: it.n, cat: c.name, q: 0};
-      renderCtrl(key);
-    });
-  });
-
-  function renderCtrl(key){
-    var el = document.querySelector('.ctrl[data-key="' + key + '"]'); if (!el) return;
-    var q = cart[key].q;
-    if (!q) el.innerHTML = '<button class="add" type="button" data-act="add" data-key="' + key + '">Agregar +</button>';
-    else el.innerHTML = '<span class="stepper"><button type="button" data-act="dec" data-key="' + key + '" aria-label="Quitar uno">−</button><output>' + q + '</output><button type="button" data-act="inc" data-key="' + key + '" aria-label="Agregar uno">+</button></span>';
-  }
-
-  filters.addEventListener("click", function(e){
-    var b = e.target.closest(".chip"); if (!b) return;
-    filters.querySelectorAll(".chip").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-    var f = b.dataset.f;
-    document.querySelectorAll(".cat").forEach(function(s){ s.hidden = !(f === "all" || s.dataset.cat === f); });
-    b.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
-  });
-
-  var countEl = document.getElementById("count"), cartBtn = document.getElementById("cartBtn");
-  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  function fly(from){
-    if (reduce) return;
-    var a = from.getBoundingClientRect(), b = cartBtn.getBoundingClientRect();
-    var d = document.createElement("div"); d.className = "fly"; document.body.appendChild(d);
-    var x0 = a.left + a.width / 2 - 8, y0 = a.top + a.height / 2 - 8, x1 = b.left + b.width - 22, y1 = b.top + b.height / 2 - 8;
-    d.animate([
-      {transform:"translate(" + x0 + "px," + y0 + "px) scale(1)"},
-      {transform:"translate(" + ((x0 + x1) / 2) + "px," + (Math.min(y0, y1) - 120) + "px) scale(1.3)", offset:.5},
-      {transform:"translate(" + x1 + "px," + y1 + "px) scale(.5)", opacity:.6}
-    ], {duration:700, easing:"cubic-bezier(.5,0,.5,1)"}).onfinish = function(){
-      d.remove(); cartBtn.classList.remove("bump"); void cartBtn.offsetWidth; cartBtn.classList.add("bump");
-    };
-  }
-
-  document.addEventListener("click", function(e){
-    var b = e.target.closest("[data-act]"); if (!b) return;
-    var key = b.dataset.key, act = b.dataset.act;
-    if (act === "add" || act === "inc"){ cart[key].q++; fly(b); }
-    if (act === "dec"){ cart[key].q = Math.max(0, cart[key].q - 1); }
-    renderCtrl(key); renderCart();
-  });
-
-  var lines = document.getElementById("lines"), send = document.getElementById("send"), note = document.getElementById("orderNote");
-  function renderCart(){
-    var total = 0, html = "";
-    Object.keys(cart).forEach(function(k){
-      var it = cart[k]; if (!it.q) return; total += it.q;
-      html += '<li><span><b>' + it.n + '</b><small>' + it.cat + '</small></span><span class="stepper"><button type="button" data-act="dec" data-key="' + k + '" aria-label="Quitar uno">−</button><output>' + it.q + '</output><button type="button" data-act="inc" data-key="' + k + '" aria-label="Agregar uno">+</button></span></li>';
-    });
-    lines.innerHTML = html || '<li class="empty" style="display:block;border:0"><strong>Tu pedido está vacío</strong>Sumá productos desde el menú y te aparecen acá.</li>';
-    countEl.textContent = total;
-    send.setAttribute("aria-disabled", total ? "false" : "true");
-    updateSend();
-  }
-  function updateSend(){
-    var msg = "¡Hola Azúcar & Amor! Quiero hacer este pedido:\n";
-    Object.keys(cart).forEach(function(k){ var it = cart[k]; if (it.q) msg += "• " + it.q + " × " + it.n + "\n"; });
-    if (note.value.trim()) msg += "\nDetalles: " + note.value.trim();
-    send.href = waLink(msg);
-  }
-  note.addEventListener("input", updateSend);
-
-  var drawer = document.getElementById("drawer"), scrim = document.getElementById("scrim");
-  function openCart(){ drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false"); }
-  function closeCart(){ drawer.classList.remove("on"); scrim.classList.remove("on"); drawer.setAttribute("aria-hidden", "true"); }
-  cartBtn.addEventListener("click", openCart);
-  document.getElementById("openCart2").addEventListener("click", openCart);
-  document.getElementById("closeCart").addEventListener("click", closeCart);
-  scrim.addEventListener("click", closeCart);
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeCart(); });
-  renderCart();
-
-  // Lluvia de azúcar y granas en el hero
-  var cv = document.getElementById("sugar"), ctx = cv.getContext("2d"), hero = cv.parentElement;
-  var COLORS = ["#e3a99b", "#f7ecdc", "#b8683f", "#a9c08b", "#f6d36a"], bits = [], W, H, dpr;
-  function size(){
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = hero.clientWidth; H = hero.clientHeight;
-    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-  function make(y){
-    return {x:Math.random() * W, y:y == null ? Math.random() * H : y, l:4 + Math.random() * 7, w:2.2 + Math.random() * 1.6,
-      r:Math.random() * Math.PI, vr:(Math.random() - .5) * .04, vy:.25 + Math.random() * .55, sway:Math.random() * 6.28,
-      c:COLORS[Math.floor(Math.random() * COLORS.length)], a:.35 + Math.random() * .45};
-  }
-  size();
-  var N = Math.round(Math.min(70, W / 16));
-  for (var i = 0; i < N; i++) bits.push(make());
-  function draw(){
-    ctx.clearRect(0, 0, W, H);
-    bits.forEach(function(b){
-      ctx.save(); ctx.globalAlpha = b.a; ctx.translate(b.x, b.y); ctx.rotate(b.r);
-      ctx.fillStyle = b.c; ctx.beginPath();
-      if (ctx.roundRect) ctx.roundRect(-b.l / 2, -b.w / 2, b.l, b.w, b.w / 2); else ctx.rect(-b.l / 2, -b.w / 2, b.l, b.w);
-      ctx.fill(); ctx.restore();
-    });
-  }
-  function tick(){
-    bits.forEach(function(b, i){
-      b.y += b.vy; b.sway += .015; b.x += Math.sin(b.sway) * .3; b.r += b.vr;
-      if (b.y > H + 10) bits[i] = make(-10);
-    });
-    draw(); raf = requestAnimationFrame(tick);
-  }
-  var raf;
-  window.addEventListener("resize", function(){ size(); draw(); });
-  if (reduce) draw(); else tick();
-  document.addEventListener("visibilitychange", function(){
-    if (reduce) return;
-    if (document.hidden) cancelAnimationFrame(raf); else tick();
-  });
-})();
-</script>
+<script src="datos.js"></script>
+<script src="clave.js"></script>
+<script src="app.js"></script>
 
 </body>
 </html>

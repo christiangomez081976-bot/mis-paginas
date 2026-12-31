@@ -13,5 +13,5 @@ Cloudflare Workers, uno por sitio, conectados a este repositorio (cada cambio en
 
 | Worker | Root directory | Configuración |
 |---|---|---|
-| `mis-paginas` | `/` | `wrangler.jsonc` → publica `azucar-y-amor/` |
+| `mis-paginas` | `/` | `wrangler.jsonc` → publica `azucar-y-amor/` y la API `azucar-api/` |
 | `taller-movil` | `taller-movil` | `taller-movil/wrangler.jsonc` |
